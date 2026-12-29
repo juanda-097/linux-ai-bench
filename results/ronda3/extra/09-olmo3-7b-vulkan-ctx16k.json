@@ -1,0 +1,744 @@
+{
+  "schema_version": "0.2.0",
+  "harness_version": "0.2.0",
+  "is_example_placeholder": false,
+  "dry_run": false,
+  "created_at": "2026-12-29T18:48:44+00:00",
+  "author": "Juan David Jaramillo Ortiz",
+  "backend": "ollama",
+  "llama_cpp_backend": null,
+  "model": "olmo-3:7b-instruct",
+  "parameters": {
+    "runs": 3,
+    "warmup_runs": 1,
+    "prompt_tokens": 512,
+    "gen_tokens": 128,
+    "gpu_layers": 999,
+    "vram_device": "0000:03:00.0",
+    "num_ctx": 20480,
+    "vary_prompt": true,
+    "think": "default",
+    "prompt_label": "ctx16k",
+    "sample_interval_s": 0.25,
+    "timeout_s": 900,
+    "prompt": "Read the following text carefully.\n\nThe small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. \n\nSummarize the text in three sentences.",
+    "ollama_options": {
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "software": {
+    "kernel": "7.4.0-pikaos",
+    "python": "3.14.8",
+    "mesa": "Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+    "rocm": "7.2 (bundled with Ollama)",
+    "amd_smi": null,
+    "amdgpu_driver": "in-kernel (no version file)"
+  },
+  "engine": {
+    "ollama_version": "0.40.18",
+    "model": {
+      "format": "gguf",
+      "family": "olmo3",
+      "parameter_size": "7.3B",
+      "parameter_count": 7298011136,
+      "quantization_level": "Q4_K_M",
+      "architecture": "olmo3",
+      "context_length_train": 65536,
+      "block_count": 32,
+      "embedding_length": 4096,
+      "license": null
+    },
+    "loaded_model": {
+      "size_mib": 5889.7,
+      "size_vram_mib": 5889.7,
+      "vram_fraction": 1.0,
+      "context_length": 20480,
+      "runner": "llamacpp"
+    },
+    "llama_server_backends": {
+      "llama-b13269": [
+        "llama-b13269/libggml-cpu-zen4.so",
+        "llama-b13269/libggml-rpc.so",
+        "llama-b13269/libggml-vulkan.so"
+      ],
+      "ollama": [
+        "ollama/libggml-cpu-zen4.so",
+        "vulkan/libggml-vulkan.so"
+      ]
+    },
+    "log_summary": {
+      "lines": [
+        "load_tensors: offloading output layer to GPU",
+        "llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9070 (RADV GFX1201)) (0000:03:00.0) - 16234 MiB free",
+        "load_tensors: offloading 31 repeating layers to GPU",
+        "load_tensors: offloaded 33/33 layers to GPU",
+        "load_tensors:   CPU_Mapped model buffer size =   220.34 MiB",
+        "load_tensors:      Vulkan0 model buffer size =  4040.72 MiB",
+        "common_memory_breakdown_print: |   - Vulkan0 (RX 9070 (RADV GFX1201)) | 16304 = 16234 + (8449 =  4040 +    4288 +     121) +       -8379 |",
+        "llama_context: n_ctx                 = 20480",
+        "llama_kv_cache:    Vulkan0 KV buffer size =  2560.00 MiB",
+        "llama_kv_cache:    Vulkan0 KV buffer size =  1728.00 MiB",
+        "sched_reserve:    Vulkan0 compute buffer size =   121.02 MiB",
+        "sched_reserve: Vulkan_Host compute buffer size =    56.54 MiB",
+        "slot   load_model: id  0 | task -1 | new slot, n_ctx = 20480"
+      ]
+    }
+  },
+  "gpu_backend": "vulkan",
+  "test_id": "09-olmo3-7b-vulkan-ctx16k",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 69.8,
+    "gtt_used_mib": 535.5,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ]
+  },
+  "raw_samples_file": "09-olmo3-7b-vulkan-ctx16k.samples.json",
+  "planned_command": {
+    "http": "POST http://127.0.0.1:11441/api/generate",
+    "model": "olmo-3:7b-instruct",
+    "num_predict": 128
+  },
+  "system": {
+    "schema_version": "0.1.0",
+    "collected_at": "2026-12-29T18:48:44+00:00",
+    "distro": {
+      "name": "PikaOS",
+      "pretty_name": "PikaOS 4",
+      "version_id": "4",
+      "id": "pika"
+    },
+    "kernel": "7.4.0-pikaos",
+    "cpu": {
+      "model": "AMD Ryzen 5 9600X 6-Core Processor",
+      "physical_cores": 6,
+      "logical_threads": 6,
+      "architecture": "x86_64"
+    },
+    "memory": {
+      "total_mib": 46964.9,
+      "available_mib": 38416.3
+    },
+    "gpus": {
+      "drm": [
+        {
+          "card": "card1",
+          "vendor_id": "0x1002",
+          "device_id": "0x7550",
+          "driver": "amdgpu",
+          "vram_total_mib": 16304.0
+        },
+        {
+          "card": "card2",
+          "vendor_id": "0x1002",
+          "device_id": "0x13c0",
+          "driver": "amdgpu",
+          "vram_total_mib": 512.0
+        }
+      ],
+      "lspci": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "03:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Navi 48 [Radeon RX 9070/9070 XT/9070 GRE] [1002:7550] (rev c3)",
+          "10:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Granite Ridge [Radeon 610M] [1002:13c0] (rev c6)"
+        ]
+      },
+      "rocm_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "vulkaninfo": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "GPU0:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+          "deviceName         = AMD Ryzen 5 9600X 6-Core Processor (RADV RAPHAEL_MENDOCINO)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU1:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU",
+          "deviceName         = AMD Radeon RX 9070 (RADV GFX1201)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU2:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_CPU",
+          "deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)",
+          "driverName         = llvmpipe",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624) (LLVM 21.1.8)",
+          "conformanceVersion = 1.3.1.1"
+        ]
+      },
+      "nvidia_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "sycl_ls": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      }
+    },
+    "python": "3.14.8"
+  },
+  "runs": [
+    {
+      "run_index": 1,
+      "warmup": true,
+      "prompt_tokens_per_second": 2932.77,
+      "generation_tokens_per_second": 71.28,
+      "latency_ms": 5427.33,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8584.2,
+      "vram_baseline_mib": 69.8,
+      "vram_increase_mib": 8514.4,
+      "load_duration_ms": 828.28,
+      "prompt_eval_duration_ms": 4599.06,
+      "eval_duration_ms": 1473.08,
+      "total_duration_ms": 6913.31,
+      "wall_time_ms": 6924.27,
+      "prompt_eval_count": 13488,
+      "eval_count": 105,
+      "prompt_chars": 65034,
+      "response_excerpt": "The small library on the corner of Maple Street opens every morning at eight, where Marta, the librarian, arranges returned books on wooden carts and checks them for loose pages. Throughout the day, children from the nearby school visit after lunch to read stories about rivers, mountains, and old tr",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 12692.4,
+      "telemetry": {
+        "samples": 30,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2014.0,
+          "avg": 4756.9,
+          "max": 5432.2
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 41.4,
+          "max": 60.8
+        },
+        "cpu_temp_c": {
+          "min": 65.5,
+          "avg": 66.6,
+          "max": 68.1
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 77.8,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 535.5,
+          "avg": 926.2,
+          "max": 1616.5
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 1054.9,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 26.9,
+          "max": 84.0
+        },
+        "power_w": {
+          "min": 15.0,
+          "avg": 171.1,
+          "max": 227.0
+        },
+        "ram_used_mib": {
+          "min": 8560.8,
+          "avg": 9753.0,
+          "max": 12692.4
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2036.6,
+          "max": 3009.0
+        },
+        "temp_edge_c": {
+          "min": 52.0,
+          "avg": 55.5,
+          "max": 57.0
+        },
+        "temp_junction_c": {
+          "min": 52.0,
+          "avg": 73.9,
+          "max": 85.0
+        },
+        "temp_mem_c": {
+          "min": 60.0,
+          "avg": 64.8,
+          "max": 73.0
+        },
+        "vram_used_mib": {
+          "min": 69.8,
+          "avg": 7712.6,
+          "max": 8584.2
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8504.0,
+          "gtt_mib": 1082.9,
+          "vram_resident_mib": 8514.5
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "run_index": 1,
+      "warmup": false,
+      "prompt_tokens_per_second": 3013.89,
+      "generation_tokens_per_second": 71.47,
+      "latency_ms": 4475.49,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8587.0,
+      "vram_baseline_mib": 8584.2,
+      "vram_increase_mib": 2.8,
+      "load_duration_ms": 0.87,
+      "prompt_eval_duration_ms": 4474.62,
+      "eval_duration_ms": 1301.29,
+      "total_duration_ms": 6132.21,
+      "wall_time_ms": 6142.23,
+      "prompt_eval_count": 13486,
+      "eval_count": 93,
+      "prompt_chars": 65027,
+      "response_excerpt": "The text describes Marta, the librarian at the small library on the corner of Maple Street, who every morning arranges returned books on a wooden cart and checks them for loose pages. After schoolchildren visit each afternoon to read stories about rivers, mountains, and old trains, Marta also wipes ",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 19007.7,
+      "telemetry": {
+        "samples": 27,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2507.1,
+          "avg": 4685.7,
+          "max": 5433.7
+        },
+        "cpu_percent": {
+          "min": 14.0,
+          "avg": 47.1,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 64.9,
+          "avg": 65.5,
+          "max": 66.0
+        },
+        "gpu_busy_percent": {
+          "min": 3.0,
+          "avg": 85.9,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 1616.5,
+          "avg": 1616.5,
+          "max": 1616.5
+        },
+        "mclk_mhz": {
+          "min": 772.0,
+          "avg": 1186.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 27.7,
+          "max": 85.0
+        },
+        "power_w": {
+          "min": 36.0,
+          "avg": 187.2,
+          "max": 230.0
+        },
+        "ram_used_mib": {
+          "min": 12693.0,
+          "avg": 16492.1,
+          "max": 19007.7
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2224.4,
+          "max": 2990.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 56.7,
+          "max": 57.0
+        },
+        "temp_junction_c": {
+          "min": 61.0,
+          "avg": 78.5,
+          "max": 85.0
+        },
+        "temp_mem_c": {
+          "min": 65.0,
+          "avg": 67.8,
+          "max": 74.0
+        },
+        "vram_used_mib": {
+          "min": 8584.2,
+          "avg": 8586.6,
+          "max": 8587.0
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8506.7,
+          "gtt_mib": 1082.9,
+          "vram_resident_mib": 8517.2
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "run_index": 2,
+      "warmup": false,
+      "prompt_tokens_per_second": 3018.86,
+      "generation_tokens_per_second": 71.39,
+      "latency_ms": 4468.03,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8587.0,
+      "vram_baseline_mib": 8587.0,
+      "vram_increase_mib": 0.0,
+      "load_duration_ms": 0.79,
+      "prompt_eval_duration_ms": 4467.24,
+      "eval_duration_ms": 1316.73,
+      "total_duration_ms": 6148.86,
+      "wall_time_ms": 6157.15,
+      "prompt_eval_count": 13486,
+      "eval_count": 94,
+      "prompt_chars": 65027,
+      "response_excerpt": "The small library on the corner of Maple Street is visited daily at 8:00 AM by Marta the librarian, who organizes returned books on a wooden cart and ensures each book has no loose pages. After schoolchildren arrive for story sessions about rivers, mountains, and old trains, Marta clears the foggy l",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 19007.9,
+      "telemetry": {
+        "samples": 27,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 1172.6,
+          "avg": 4408.7,
+          "max": 5435.3
+        },
+        "cpu_percent": {
+          "min": 14.1,
+          "avg": 46.2,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 64.8,
+          "avg": 65.2,
+          "max": 65.4
+        },
+        "gpu_busy_percent": {
+          "min": 4.0,
+          "avg": 83.3,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 1616.5,
+          "avg": 1616.5,
+          "max": 1616.5
+        },
+        "mclk_mhz": {
+          "min": 772.0,
+          "avg": 1193.6,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 27.1,
+          "max": 84.0
+        },
+        "power_w": {
+          "min": 24.0,
+          "avg": 179.4,
+          "max": 220.0
+        },
+        "ram_used_mib": {
+          "min": 14716.1,
+          "avg": 16946.3,
+          "max": 19007.9
+        },
+        "sclk_mhz": {
+          "min": 12.0,
+          "avg": 2166.7,
+          "max": 3002.0
+        },
+        "temp_edge_c": {
+          "min": 55.0,
+          "avg": 56.8,
+          "max": 58.0
+        },
+        "temp_junction_c": {
+          "min": 58.0,
+          "avg": 78.3,
+          "max": 86.0
+        },
+        "temp_mem_c": {
+          "min": 65.0,
+          "avg": 67.9,
+          "max": 74.0
+        },
+        "vram_used_mib": {
+          "min": 8587.0,
+          "avg": 8587.0,
+          "max": 8587.0
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8506.7,
+          "gtt_mib": 1082.9,
+          "vram_resident_mib": 8517.2
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "run_index": 3,
+      "warmup": false,
+      "prompt_tokens_per_second": 3015.96,
+      "generation_tokens_per_second": 71.31,
+      "latency_ms": 4472.32,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8587.0,
+      "vram_baseline_mib": 8587.0,
+      "vram_increase_mib": 0.0,
+      "load_duration_ms": 0.78,
+      "prompt_eval_duration_ms": 4471.54,
+      "eval_duration_ms": 1360.35,
+      "total_duration_ms": 6193.95,
+      "wall_time_ms": 6205.68,
+      "prompt_eval_count": 13486,
+      "eval_count": 97,
+      "prompt_chars": 65027,
+      "response_excerpt": "The small library on the corner of Maple Street is visited daily at 8:00 AM by Marta the librarian, who organizes returned books on a wooden cart and ensures each book has no loose pages. After schoolchildren arrive from the nearby school for story readings about rivers, mountains, and old trains, M",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 19077.6,
+      "telemetry": {
+        "samples": 27,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 1428.6,
+          "avg": 4343.9,
+          "max": 5437.1
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 43.2,
+          "max": 62.4
+        },
+        "cpu_temp_c": {
+          "min": 65.0,
+          "avg": 66.9,
+          "max": 69.2
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 88.0,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 1616.5,
+          "avg": 1616.5,
+          "max": 1616.5
+        },
+        "mclk_mhz": {
+          "min": 772.0,
+          "avg": 1193.6,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 27.9,
+          "max": 86.0
+        },
+        "power_w": {
+          "min": 31.0,
+          "avg": 195.2,
+          "max": 256.0
+        },
+        "ram_used_mib": {
+          "min": 14762.2,
+          "avg": 17008.7,
+          "max": 19077.6
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2279.9,
+          "max": 3006.0
+        },
+        "temp_edge_c": {
+          "min": 55.0,
+          "avg": 56.9,
+          "max": 58.0
+        },
+        "temp_junction_c": {
+          "min": 61.0,
+          "avg": 79.8,
+          "max": 86.0
+        },
+        "temp_mem_c": {
+          "min": 65.0,
+          "avg": 68.7,
+          "max": 74.0
+        },
+        "vram_used_mib": {
+          "min": 8587.0,
+          "avg": 8587.0,
+          "max": 8587.0
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8506.7,
+          "gtt_mib": 1082.9,
+          "vram_resident_mib": 8517.2
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "measured_runs_ok": 3,
+    "measured_runs_failed": 0,
+    "prompt_tokens_per_second_median": 3015.96,
+    "generation_tokens_per_second_median": 71.39,
+    "latency_ms_median": 4472.32,
+    "vram_peak_mib_max": 8587.0,
+    "load_duration_ms_first_run": 828.28,
+    "prompt_eval_duration_ms_median": 4471.54,
+    "eval_duration_ms_median": 1316.73,
+    "total_duration_ms_median": 6148.86,
+    "wall_time_ms_median": 6157.15,
+    "vram_increase_mib_first_run": 8514.4
+  },
+  "notes": "Review before publishing: remove personal paths, check that the backend really used the GPU (engine logs), and confirm model file and quantization.",
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 8587.0,
+    "gtt_used_mib": 1616.5,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "ollama-system",
+        "vram_mib": 8506.7,
+        "gtt_mib": 1082.9,
+        "vram_resident_mib": 8517.2
+      },
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ]
+  }
+}

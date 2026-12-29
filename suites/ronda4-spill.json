@@ -1,0 +1,60 @@
+{
+  "name": "ronda4-spill-rx9070",
+  "models_dir": "${LINUX_AI_BENCH_MODELS}",
+  "servers": {
+    "rocm": {
+      "port": 11434,
+      "env": {
+        "OLLAMA_VULKAN": "false",
+        "ROCR_VISIBLE_DEVICES": "0",
+        "HIP_VISIBLE_DEVICES": "0"
+      }
+    },
+    "vulkan": {
+      "port": 11441,
+      "env": {
+        "OLLAMA_VULKAN": "true",
+        "ROCR_VISIBLE_DEVICES": "-1",
+        "GGML_VK_VISIBLE_DEVICES": "1"
+      }
+    }
+  },
+  "tests": [
+    {
+      "id": "01-qwen3.6-35b-a3b-rocm-short",
+      "server": "rocm",
+      "model": "qwen3.6:35b-a3b-q4_K_M",
+      "prompt": "short",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "02-qwen3.6-35b-a3b-rocm-long",
+      "server": "rocm",
+      "model": "qwen3.6:35b-a3b-q4_K_M",
+      "prompt": "long",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "03-qwen3.6-35b-a3b-vulkan-short",
+      "server": "vulkan",
+      "model": "qwen3.6:35b-a3b-q4_K_M",
+      "prompt": "short",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "04-gemma4-31b-qat-rocm-short",
+      "server": "rocm",
+      "model": "gemma4:31b-it-qat",
+      "prompt": "short",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    }
+  ]
+}

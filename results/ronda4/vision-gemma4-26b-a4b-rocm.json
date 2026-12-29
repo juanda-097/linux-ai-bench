@@ -1,0 +1,560 @@
+{
+  "schema": "linux-ai-bench vision result 0.1",
+  "created_at": "2026-12-29T18:50:45+00:00",
+  "engine": "Ollama",
+  "gpu_backend": "rocm",
+  "model": "gemma4:26b-a4b-it-qat",
+  "prompt": "Describe this image in two or three sentences in English. Name the main objects you see.",
+  "image": "synthetic SFW scene drawn with PIL: blue sky, yellow sun, two grey mountains, blue lake, brown house with red roof, green tree",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 69.8,
+    "gtt_used_mib": 535.5,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ],
+    "free": true,
+    "reasons": []
+  },
+  "runs": [
+    {
+      "run_index": 0,
+      "warmup": true,
+      "error": null,
+      "wall_seconds": 6.231,
+      "response": "This is a simple digital illustration of a landscape under a bright blue sky. The main objects in the image are two grey mountains with a white peak, a small brown house, a green tree, and a bright yellow sun.",
+      "load_duration": 5191926101,
+      "prompt_eval_count": 209,
+      "prompt_eval_duration": 522177000,
+      "eval_count": 46,
+      "eval_duration": 507192000,
+      "total_duration": 6226072648,
+      "generation_tokens_per_second": 90.7,
+      "objects_mentioned": {
+        "sun": true,
+        "mountain": true,
+        "lake/water": false,
+        "house": true,
+        "tree": true
+      },
+      "objects_found": 4,
+      "vram_peak_mib": 15753.1,
+      "telemetry": {
+        "samples": 27,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 1418.1,
+          "avg": 4163.7,
+          "max": 5429.4
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 27.5,
+          "max": 50.7
+        },
+        "cpu_temp_c": {
+          "min": 66.8,
+          "avg": 72.5,
+          "max": 75.9
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 24.3,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 535.5,
+          "avg": 541.1,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 588.8,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 4.4,
+          "max": 35.0
+        },
+        "power_w": {
+          "min": 12.0,
+          "avg": 50.4,
+          "max": 238.0
+        },
+        "ram_used_mib": {
+          "min": 8674.1,
+          "avg": 9250.5,
+          "max": 9797.5
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 886.3,
+          "max": 3092.0
+        },
+        "temp_edge_c": {
+          "min": 49.0,
+          "avg": 50.1,
+          "max": 54.0
+        },
+        "temp_junction_c": {
+          "min": 49.0,
+          "avg": 53.3,
+          "max": 79.0
+        },
+        "temp_mem_c": {
+          "min": 52.0,
+          "avg": 53.3,
+          "max": 58.0
+        },
+        "vram_used_mib": {
+          "min": 69.8,
+          "avg": 6230.2,
+          "max": 15753.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 15554.9,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 15554.9
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "run_index": 1,
+      "warmup": false,
+      "error": null,
+      "wall_seconds": 0.541,
+      "response": "This is a simple digital illustration of a landscape under a bright blue sky. The main objects in the image are two grey mountains with a white peak, a small brown house, a green tree, and a bright yellow sun.",
+      "load_duration": 899654,
+      "prompt_eval_count": 209,
+      "prompt_eval_duration": 41323000,
+      "eval_count": 46,
+      "eval_duration": 493043000,
+      "total_duration": 539083030,
+      "generation_tokens_per_second": 93.3,
+      "objects_mentioned": {
+        "sun": true,
+        "mountain": true,
+        "lake/water": false,
+        "house": true,
+        "tree": true
+      },
+      "objects_found": 4,
+      "vram_peak_mib": 15753.1,
+      "telemetry": {
+        "samples": 5,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 4906.4,
+          "avg": 5204.2,
+          "max": 5377.5
+        },
+        "cpu_percent": {
+          "min": 44.8,
+          "avg": 48.4,
+          "max": 52.2
+        },
+        "cpu_temp_c": {
+          "min": 73.0,
+          "avg": 73.7,
+          "max": 74.5
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 56.8,
+          "max": 94.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 20.2,
+          "max": 35.0
+        },
+        "power_w": {
+          "min": 42.0,
+          "avg": 118.0,
+          "max": 172.0
+        },
+        "ram_used_mib": {
+          "min": 9011.0,
+          "avg": 9036.6,
+          "max": 9053.6
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1831.2,
+          "max": 3052.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 54.0,
+          "max": 54.0
+        },
+        "temp_junction_c": {
+          "min": 60.0,
+          "avg": 65.2,
+          "max": 69.0
+        },
+        "temp_mem_c": {
+          "min": 58.0,
+          "avg": 58.8,
+          "max": 60.0
+        },
+        "vram_used_mib": {
+          "min": 15753.1,
+          "avg": 15753.1,
+          "max": 15753.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 15554.9,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 15554.9
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "run_index": 2,
+      "warmup": false,
+      "error": null,
+      "wall_seconds": 0.544,
+      "response": "This is a simple digital illustration of a landscape under a bright blue sky. The main objects in the image are two grey mountains with a white peak, a small brown house, a green tree, and a bright yellow sun.",
+      "load_duration": 1598791,
+      "prompt_eval_count": 209,
+      "prompt_eval_duration": 43996000,
+      "eval_count": 46,
+      "eval_duration": 493946000,
+      "total_duration": 542433036,
+      "generation_tokens_per_second": 93.13,
+      "objects_mentioned": {
+        "sun": true,
+        "mountain": true,
+        "lake/water": false,
+        "house": true,
+        "tree": true
+      },
+      "objects_found": 4,
+      "vram_peak_mib": 15755.4,
+      "telemetry": {
+        "samples": 5,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5003.2,
+          "avg": 5241.5,
+          "max": 5382.1
+        },
+        "cpu_percent": {
+          "min": 46.9,
+          "avg": 48.5,
+          "max": 50.7
+        },
+        "cpu_temp_c": {
+          "min": 74.5,
+          "avg": 74.9,
+          "max": 75.5
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 54.0,
+          "max": 93.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 18.8,
+          "max": 34.0
+        },
+        "power_w": {
+          "min": 41.0,
+          "avg": 112.6,
+          "max": 172.0
+        },
+        "ram_used_mib": {
+          "min": 9053.8,
+          "avg": 9076.1,
+          "max": 9091.0
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1819.0,
+          "max": 3053.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 54.2,
+          "max": 55.0
+        },
+        "temp_junction_c": {
+          "min": 61.0,
+          "avg": 65.8,
+          "max": 69.0
+        },
+        "temp_mem_c": {
+          "min": 59.0,
+          "avg": 59.8,
+          "max": 60.0
+        },
+        "vram_used_mib": {
+          "min": 15753.1,
+          "avg": 15754.5,
+          "max": 15755.4
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 15557.3,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 15557.3
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "run_index": 3,
+      "warmup": false,
+      "error": null,
+      "wall_seconds": 0.545,
+      "response": "This is a simple digital illustration of a landscape under a bright blue sky. The main objects in the image are two grey mountains with a white peak, a small brown house, a green tree, and a bright yellow sun.",
+      "load_duration": 715737,
+      "prompt_eval_count": 209,
+      "prompt_eval_duration": 40196000,
+      "eval_count": 46,
+      "eval_duration": 499087000,
+      "total_duration": 544244651,
+      "generation_tokens_per_second": 92.17,
+      "objects_mentioned": {
+        "sun": true,
+        "mountain": true,
+        "lake/water": false,
+        "house": true,
+        "tree": true
+      },
+      "objects_found": 4,
+      "vram_peak_mib": 15755.4,
+      "telemetry": {
+        "samples": 5,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5151.3,
+          "avg": 5268.6,
+          "max": 5374.0
+        },
+        "cpu_percent": {
+          "min": 46.2,
+          "avg": 60.5,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 75.5,
+          "avg": 75.6,
+          "max": 75.8
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 56.8,
+          "max": 94.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 20.0,
+          "max": 35.0
+        },
+        "power_w": {
+          "min": 43.0,
+          "avg": 116.8,
+          "max": 174.0
+        },
+        "ram_used_mib": {
+          "min": 9091.0,
+          "avg": 9091.1,
+          "max": 9091.2
+        },
+        "sclk_mhz": {
+          "min": 38.0,
+          "avg": 1799.6,
+          "max": 3044.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 54.8,
+          "max": 55.0
+        },
+        "temp_junction_c": {
+          "min": 64.0,
+          "avg": 66.4,
+          "max": 69.0
+        },
+        "temp_mem_c": {
+          "min": 60.0,
+          "avg": 60.0,
+          "max": 60.0
+        },
+        "vram_used_mib": {
+          "min": 15755.4,
+          "avg": 15755.4,
+          "max": 15755.4
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 15557.3,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 15557.3
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    }
+  ],
+  "loaded_models": [
+    {
+      "name": "gemma4:26b-a4b-it-qat",
+      "size_mib": 14389.9,
+      "size_vram_mib": 13938.4
+    }
+  ],
+  "summary": {
+    "runs_ok": 3,
+    "wall_seconds_median": 0.544,
+    "generation_tokens_per_second_median": 93.13,
+    "objects_found_median": 4,
+    "vram_peak_mib_max": 15755.4
+  },
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 15755.4,
+    "gtt_used_mib": 541.6,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "ollama-system",
+        "vram_mib": 15557.3,
+        "gtt_mib": 8.1,
+        "vram_resident_mib": 15557.3
+      },
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ]
+  }
+}

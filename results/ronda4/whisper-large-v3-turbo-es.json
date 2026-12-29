@@ -1,0 +1,731 @@
+{
+  "schema": "linux-ai-bench whisper result 0.1",
+  "created_at": "2026-12-29T18:50:32+00:00",
+  "engine": "transformers WhisperForConditionalGeneration",
+  "model": "whisper-large-v3-turbo",
+  "model_license": "MIT (openai/whisper-large-v3-turbo)",
+  "audio_source": "Mozilla Common Voice 17.0 Spanish dev split (fsicoli/common_voice_17_0 mirror), CC0-1.0",
+  "language": "es",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 69.8,
+    "gtt_used_mib": 535.5,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ],
+    "free": true,
+    "reasons": []
+  },
+  "clips": [
+    {
+      "clip": "common_voice_es_18307010.wav",
+      "audio_seconds": 5.57,
+      "warmup": true,
+      "reference": "Estamos construyendo una plataforma de lanzamiento .",
+      "seconds": 2.287,
+      "hypothesis": "Estamos construyendo una plataforma de lanzamiento.",
+      "wer": 0.0,
+      "real_time_factor": 0.411,
+      "vram_peak_mib": 2386.1,
+      "telemetry": {
+        "samples": 25,
+        "interval_s": 0.1,
+        "cpu_freq_mhz": {
+          "min": 1808.3,
+          "avg": 3525.3,
+          "max": 5430.6
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 17.4,
+          "max": 36.2
+        },
+        "cpu_temp_c": {
+          "min": 71.0,
+          "avg": 72.2,
+          "max": 75.0
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 38.8,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 621.6,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 0.9,
+          "max": 11.0
+        },
+        "power_w": {
+          "min": 12.0,
+          "avg": 69.5,
+          "max": 149.0
+        },
+        "ram_used_mib": {
+          "min": 10027.9,
+          "avg": 10297.8,
+          "max": 10931.6
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1406.6,
+          "max": 3093.0
+        },
+        "temp_edge_c": {
+          "min": 50.0,
+          "avg": 51.4,
+          "max": 53.0
+        },
+        "temp_junction_c": {
+          "min": 50.0,
+          "avg": 57.8,
+          "max": 73.0
+        },
+        "temp_mem_c": {
+          "min": 52.0,
+          "avg": 53.0,
+          "max": 54.0
+        },
+        "vram_used_mib": {
+          "min": 1938.2,
+          "avg": 2158.3,
+          "max": 2386.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 2265.0,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 2265.0
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "clip": "common_voice_es_18307012.wav",
+      "audio_seconds": 5.18,
+      "warmup": false,
+      "reference": "la sombra negruzca de un indio asomó en la puerta :",
+      "seconds": 0.102,
+      "hypothesis": "La sombra negruzca de un indio asomó en la puerta.",
+      "wer": 0.0,
+      "real_time_factor": 0.02,
+      "vram_peak_mib": 2386.1,
+      "telemetry": {
+        "samples": 4,
+        "interval_s": 0.1,
+        "cpu_freq_mhz": {
+          "min": 3690.0,
+          "avg": 4327.3,
+          "max": 4630.4
+        },
+        "cpu_percent": {
+          "min": 33.9,
+          "avg": 33.9,
+          "max": 33.9
+        },
+        "cpu_temp_c": {
+          "min": 74.9,
+          "avg": 74.9,
+          "max": 74.9
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 49.0,
+          "max": 93.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 11.5,
+          "max": 23.0
+        },
+        "power_w": {
+          "min": 43.0,
+          "avg": 112.5,
+          "max": 182.0
+        },
+        "ram_used_mib": {
+          "min": 10930.2,
+          "avg": 10931.0,
+          "max": 10931.8
+        },
+        "sclk_mhz": {
+          "min": 51.0,
+          "avg": 1426.0,
+          "max": 2801.0
+        },
+        "temp_edge_c": {
+          "min": 52.0,
+          "avg": 52.0,
+          "max": 52.0
+        },
+        "temp_junction_c": {
+          "min": 52.0,
+          "avg": 58.5,
+          "max": 65.0
+        },
+        "temp_mem_c": {
+          "min": 55.0,
+          "avg": 55.5,
+          "max": 56.0
+        },
+        "vram_used_mib": {
+          "min": 2386.1,
+          "avg": 2386.1,
+          "max": 2386.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 2265.0,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 2265.0
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "clip": "common_voice_es_18308859.wav",
+      "audio_seconds": 5.57,
+      "warmup": false,
+      "reference": "te veo muy arreglada . ¿ has quedado con alguien ?",
+      "seconds": 0.086,
+      "hypothesis": "Te veo muy arreglada. ¿Has quedado con alguien?",
+      "wer": 0.0,
+      "real_time_factor": 0.015,
+      "vram_peak_mib": 2386.1,
+      "telemetry": {
+        "samples": 3,
+        "interval_s": 0.1,
+        "cpu_freq_mhz": {
+          "min": 3085.0,
+          "avg": 3916.7,
+          "max": 4347.7
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 16.4,
+          "max": 32.7
+        },
+        "cpu_temp_c": {
+          "min": 74.8,
+          "avg": 74.9,
+          "max": 74.9
+        },
+        "gpu_busy_percent": {
+          "min": 7.0,
+          "avg": 34.7,
+          "max": 90.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 6.3,
+          "max": 19.0
+        },
+        "power_w": {
+          "min": 45.0,
+          "avg": 91.3,
+          "max": 184.0
+        },
+        "ram_used_mib": {
+          "min": 10932.1,
+          "avg": 10932.1,
+          "max": 10932.1
+        },
+        "sclk_mhz": {
+          "min": 909.0,
+          "avg": 1408.0,
+          "max": 2406.0
+        },
+        "temp_edge_c": {
+          "min": 52.0,
+          "avg": 52.0,
+          "max": 52.0
+        },
+        "temp_junction_c": {
+          "min": 59.0,
+          "avg": 61.0,
+          "max": 65.0
+        },
+        "temp_mem_c": {
+          "min": 56.0,
+          "avg": 56.0,
+          "max": 56.0
+        },
+        "vram_used_mib": {
+          "min": 2386.1,
+          "avg": 2386.1,
+          "max": 2386.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 2265.0,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 2265.0
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "clip": "common_voice_es_18308860.wav",
+      "audio_seconds": 5.04,
+      "warmup": false,
+      "reference": "¡ Por tu culpa , está en peligro la seguridad del universo entero !",
+      "seconds": 0.084,
+      "hypothesis": "Por tu culpa está en peligro la seguridad del universo entero.",
+      "wer": 0.0,
+      "real_time_factor": 0.017,
+      "vram_peak_mib": 2386.1,
+      "telemetry": {
+        "samples": 3,
+        "interval_s": 0.1,
+        "cpu_freq_mhz": {
+          "min": 3902.9,
+          "avg": 4269.9,
+          "max": 4548.2
+        },
+        "cpu_percent": {
+          "min": 34.0,
+          "avg": 67.0,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 74.8,
+          "avg": 74.9,
+          "max": 74.9
+        },
+        "gpu_busy_percent": {
+          "min": 6.0,
+          "avg": 33.3,
+          "max": 88.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 6.0,
+          "max": 18.0
+        },
+        "power_w": {
+          "min": 45.0,
+          "avg": 90.7,
+          "max": 182.0
+        },
+        "ram_used_mib": {
+          "min": 10924.2,
+          "avg": 10929.5,
+          "max": 10932.1
+        },
+        "sclk_mhz": {
+          "min": 859.0,
+          "avg": 1335.3,
+          "max": 2288.0
+        },
+        "temp_edge_c": {
+          "min": 53.0,
+          "avg": 53.0,
+          "max": 53.0
+        },
+        "temp_junction_c": {
+          "min": 61.0,
+          "avg": 62.7,
+          "max": 66.0
+        },
+        "temp_mem_c": {
+          "min": 56.0,
+          "avg": 56.0,
+          "max": 56.0
+        },
+        "vram_used_mib": {
+          "min": 2386.1,
+          "avg": 2386.1,
+          "max": 2386.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 2265.0,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 2265.0
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "clip": "common_voice_es_18309347.wav",
+      "audio_seconds": 6.14,
+      "warmup": false,
+      "reference": "a ver , Palomares , yo creo que lo de ser cura no es",
+      "seconds": 0.089,
+      "hypothesis": "A ver, palomares, yo creo que lo de ser cura no es.",
+      "wer": 0.0,
+      "real_time_factor": 0.014,
+      "vram_peak_mib": 2386.1,
+      "telemetry": {
+        "samples": 3,
+        "interval_s": 0.1,
+        "cpu_freq_mhz": {
+          "min": 3463.6,
+          "avg": 3945.7,
+          "max": 4282.7
+        },
+        "cpu_percent": {
+          "min": 32.1,
+          "avg": 32.1,
+          "max": 32.1
+        },
+        "cpu_temp_c": {
+          "min": 74.8,
+          "avg": 74.8,
+          "max": 74.8
+        },
+        "gpu_busy_percent": {
+          "min": 6.0,
+          "avg": 34.3,
+          "max": 91.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 6.7,
+          "max": 20.0
+        },
+        "power_w": {
+          "min": 45.0,
+          "avg": 91.3,
+          "max": 184.0
+        },
+        "ram_used_mib": {
+          "min": 10924.0,
+          "avg": 10924.1,
+          "max": 10924.2
+        },
+        "sclk_mhz": {
+          "min": 917.0,
+          "avg": 1429.3,
+          "max": 2454.0
+        },
+        "temp_edge_c": {
+          "min": 53.0,
+          "avg": 53.0,
+          "max": 53.0
+        },
+        "temp_junction_c": {
+          "min": 62.0,
+          "avg": 63.7,
+          "max": 67.0
+        },
+        "temp_mem_c": {
+          "min": 56.0,
+          "avg": 56.0,
+          "max": 56.0
+        },
+        "vram_used_mib": {
+          "min": 2386.1,
+          "avg": 2386.1,
+          "max": 2386.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 2265.0,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 2265.0
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    },
+    {
+      "clip": "common_voice_es_18309351.wav",
+      "audio_seconds": 5.18,
+      "warmup": false,
+      "reference": "Ricardo , haz el favor , sube al puente de mando",
+      "seconds": 0.085,
+      "hypothesis": "Ricardo, haz el favor, sube al puente de mando.",
+      "wer": 0.0,
+      "real_time_factor": 0.016,
+      "vram_peak_mib": 2386.1,
+      "telemetry": {
+        "samples": 3,
+        "interval_s": 0.1,
+        "cpu_freq_mhz": {
+          "min": 3998.2,
+          "avg": 4574.5,
+          "max": 5388.7
+        },
+        "cpu_percent": {
+          "min": 44.0,
+          "avg": 44.0,
+          "max": 44.0
+        },
+        "cpu_temp_c": {
+          "min": 74.8,
+          "avg": 74.9,
+          "max": 74.9
+        },
+        "gpu_busy_percent": {
+          "min": 6.0,
+          "avg": 35.0,
+          "max": 93.0
+        },
+        "gtt_used_mib": {
+          "min": 541.6,
+          "avg": 541.6,
+          "max": 541.6
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 9.7,
+          "max": 29.0
+        },
+        "power_w": {
+          "min": 45.0,
+          "avg": 76.0,
+          "max": 138.0
+        },
+        "ram_used_mib": {
+          "min": 10924.0,
+          "avg": 10924.1,
+          "max": 10924.1
+        },
+        "sclk_mhz": {
+          "min": 848.0,
+          "avg": 1600.0,
+          "max": 3104.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 54.0,
+          "max": 54.0
+        },
+        "temp_junction_c": {
+          "min": 62.0,
+          "avg": 64.3,
+          "max": 69.0
+        },
+        "temp_mem_c": {
+          "min": 57.0,
+          "avg": 57.7,
+          "max": 58.0
+        },
+        "vram_used_mib": {
+          "min": 2386.1,
+          "avg": 2386.1,
+          "max": 2386.1
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 2265.0,
+          "gtt_mib": 8.1,
+          "vram_resident_mib": 2265.0
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 2.1,
+          "gtt_mib": 525.6,
+          "vram_resident_mib": 4254.6
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0,
+          "vram_resident_mib": 0.0
+        }
+      ]
+    }
+  ],
+  "versions": {
+    "torch": "2.14.1+rocm7.2",
+    "hip": "7.2.53211",
+    "transformers": "5.24.1"
+  },
+  "load_seconds": 0.849,
+  "gpu_name": "AMD Radeon RX 9070",
+  "summary": {
+    "clips_measured": 5,
+    "load_seconds": 0.849,
+    "seconds_per_clip_median": 0.086,
+    "real_time_factor_overall": 0.016,
+    "speed_vs_realtime": 60.8,
+    "wer_mean": 0.0,
+    "vram_peak_mib_max": 2386.1,
+    "gpu_power_w_avg": 92.4
+  },
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 2386.1,
+    "gtt_used_mib": 541.6,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "python",
+        "owner": "bin",
+        "vram_mib": 2265.0,
+        "gtt_mib": 8.1,
+        "vram_resident_mib": 2265.0
+      },
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ]
+  }
+}

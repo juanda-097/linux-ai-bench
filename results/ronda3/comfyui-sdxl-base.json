@@ -1,0 +1,663 @@
+{
+  "schema": "linux-ai-bench comfyui result 0.1",
+  "created_at": "2026-12-29T18:38:09+00:00",
+  "engine": "ComfyUI",
+  "checkpoint": "sd_xl_base_1.0.safetensors",
+  "device": "0000:03:00.0",
+  "settings": {
+    "width": 1024,
+    "height": 1024,
+    "steps": 25,
+    "cfg": 7.0,
+    "seed": 42,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "images": 4,
+    "warmup": 1
+  },
+  "prompt": "A peaceful lake at sunrise, pine forest, mountains in the background, soft light, detailed, landscape photography",
+  "negative_prompt": "blurry, low quality, text, watermark",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 57.1,
+    "gtt_used_mib": 537.7,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 527.7
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ],
+    "free": true,
+    "reasons": []
+  },
+  "runs": [
+    {
+      "run_index": 1,
+      "warmup": true,
+      "seed": 42,
+      "seconds": 11.818,
+      "iterations_per_second": 4.19,
+      "seconds_per_iteration": 0.2387,
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "mean": 106.9,
+        "std": 59.08
+      },
+      "error": null,
+      "image_bytes": 1675154,
+      "vram_baseline_mib": 257.5,
+      "vram_peak_mib": 7863.9,
+      "vram_increase_mib": 7606.4,
+      "telemetry": {
+        "samples": 50,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2689.2,
+          "avg": 4200.7,
+          "max": 5365.9
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 44.9,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 75.0,
+          "avg": 76.3,
+          "max": 77.8
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 64.3,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 543.7,
+          "avg": 543.7,
+          "max": 543.7
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 904.2,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 10.2,
+          "max": 30.0
+        },
+        "power_w": {
+          "min": 12.0,
+          "avg": 133.2,
+          "max": 240.0
+        },
+        "ram_used_mib": {
+          "min": 9472.0,
+          "avg": 13891.1,
+          "max": 17375.4
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1684.2,
+          "max": 3036.0
+        },
+        "temp_edge_c": {
+          "min": 47.0,
+          "avg": 52.0,
+          "max": 55.0
+        },
+        "temp_junction_c": {
+          "min": 47.0,
+          "avg": 66.3,
+          "max": 82.0
+        },
+        "temp_mem_c": {
+          "min": 50.0,
+          "avg": 54.8,
+          "max": 61.0
+        },
+        "vram_used_mib": {
+          "min": 257.5,
+          "avg": 4993.8,
+          "max": 7863.9
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 978.0,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 1,
+      "warmup": false,
+      "seed": 43,
+      "seconds": 7.544,
+      "iterations_per_second": 4.44,
+      "seconds_per_iteration": 0.2252,
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "mean": 89.55,
+        "std": 50.11
+      },
+      "error": null,
+      "image_bytes": 1600598,
+      "vram_baseline_mib": 1086.5,
+      "vram_peak_mib": 6701.8,
+      "vram_increase_mib": 5615.3,
+      "telemetry": {
+        "samples": 33,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2210.7,
+          "avg": 3847.1,
+          "max": 5372.9
+        },
+        "cpu_percent": {
+          "min": 20.0,
+          "avg": 37.5,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 76.2,
+          "avg": 76.9,
+          "max": 77.6
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 88.4,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 543.7,
+          "avg": 543.7,
+          "max": 543.7
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 1152.2,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 15.2,
+          "max": 36.0
+        },
+        "power_w": {
+          "min": 26.0,
+          "avg": 186.5,
+          "max": 220.0
+        },
+        "ram_used_mib": {
+          "min": 17124.2,
+          "avg": 17343.6,
+          "max": 17976.2
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2084.5,
+          "max": 3058.0
+        },
+        "temp_edge_c": {
+          "min": 51.0,
+          "avg": 54.8,
+          "max": 56.0
+        },
+        "temp_junction_c": {
+          "min": 53.0,
+          "avg": 76.5,
+          "max": 82.0
+        },
+        "temp_mem_c": {
+          "min": 56.0,
+          "avg": 60.2,
+          "max": 63.0
+        },
+        "vram_used_mib": {
+          "min": 1086.5,
+          "avg": 6047.3,
+          "max": 6701.8
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 5045.2,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 2,
+      "warmup": false,
+      "seed": 44,
+      "seconds": 7.765,
+      "iterations_per_second": 4.43,
+      "seconds_per_iteration": 0.2257,
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "mean": 106.72,
+        "std": 54.5
+      },
+      "error": null,
+      "image_bytes": 1516100,
+      "vram_baseline_mib": 5153.7,
+      "vram_peak_mib": 7974.8,
+      "vram_increase_mib": 2821.1,
+      "telemetry": {
+        "samples": 33,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2692.5,
+          "avg": 3999.0,
+          "max": 5369.0
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 34.8,
+          "max": 38.3
+        },
+        "cpu_temp_c": {
+          "min": 76.4,
+          "avg": 76.7,
+          "max": 77.2
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 88.5,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 543.7,
+          "avg": 543.7,
+          "max": 543.7
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 1149.1,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 15.1,
+          "max": 33.0
+        },
+        "power_w": {
+          "min": 22.0,
+          "avg": 186.5,
+          "max": 220.0
+        },
+        "ram_used_mib": {
+          "min": 17025.4,
+          "avg": 17830.7,
+          "max": 17980.4
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2080.3,
+          "max": 3058.0
+        },
+        "temp_edge_c": {
+          "min": 52.0,
+          "avg": 55.3,
+          "max": 56.0
+        },
+        "temp_junction_c": {
+          "min": 55.0,
+          "avg": 77.2,
+          "max": 83.0
+        },
+        "temp_mem_c": {
+          "min": 59.0,
+          "avg": 61.9,
+          "max": 64.0
+        },
+        "vram_used_mib": {
+          "min": 5152.8,
+          "avg": 6406.8,
+          "max": 7974.8
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 1012.3,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 3,
+      "warmup": false,
+      "seed": 45,
+      "seconds": 7.546,
+      "iterations_per_second": 4.43,
+      "seconds_per_iteration": 0.2257,
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "mean": 111.01,
+        "std": 58.43
+      },
+      "error": null,
+      "image_bytes": 1477752,
+      "vram_baseline_mib": 1120.8,
+      "vram_peak_mib": 6736.8,
+      "vram_increase_mib": 5616.0,
+      "telemetry": {
+        "samples": 33,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2711.3,
+          "avg": 4157.0,
+          "max": 5362.5
+        },
+        "cpu_percent": {
+          "min": 20.0,
+          "avg": 35.8,
+          "max": 40.7
+        },
+        "cpu_temp_c": {
+          "min": 76.6,
+          "avg": 76.9,
+          "max": 77.4
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 87.2,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 543.7,
+          "avg": 543.7,
+          "max": 543.7
+        },
+        "mclk_mhz": {
+          "min": 456.0,
+          "avg": 1174.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 14.7,
+          "max": 30.0
+        },
+        "power_w": {
+          "min": 29.0,
+          "avg": 187.4,
+          "max": 248.0
+        },
+        "ram_used_mib": {
+          "min": 17035.8,
+          "avg": 17784.4,
+          "max": 17951.2
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2020.3,
+          "max": 3053.0
+        },
+        "temp_edge_c": {
+          "min": 52.0,
+          "avg": 55.5,
+          "max": 57.0
+        },
+        "temp_junction_c": {
+          "min": 54.0,
+          "avg": 77.9,
+          "max": 84.0
+        },
+        "temp_mem_c": {
+          "min": 60.0,
+          "avg": 63.0,
+          "max": 65.0
+        },
+        "vram_used_mib": {
+          "min": 1120.8,
+          "avg": 6084.4,
+          "max": 6736.8
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 5045.2,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 4,
+      "warmup": false,
+      "seed": 46,
+      "seconds": 7.78,
+      "iterations_per_second": 4.43,
+      "seconds_per_iteration": 0.2257,
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "mean": 104.56,
+        "std": 60.67
+      },
+      "error": null,
+      "image_bytes": 1590716,
+      "vram_baseline_mib": 5153.7,
+      "vram_peak_mib": 6737.7,
+      "vram_increase_mib": 1584.0,
+      "telemetry": {
+        "samples": 33,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2738.0,
+          "avg": 4068.2,
+          "max": 5363.4
+        },
+        "cpu_percent": {
+          "min": 33.8,
+          "avg": 36.2,
+          "max": 40.1
+        },
+        "cpu_temp_c": {
+          "min": 76.8,
+          "avg": 77.1,
+          "max": 77.6
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 87.5,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 543.7,
+          "avg": 543.7,
+          "max": 543.7
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 1149.1,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 14.8,
+          "max": 30.0
+        },
+        "power_w": {
+          "min": 14.0,
+          "avg": 186.3,
+          "max": 242.0
+        },
+        "ram_used_mib": {
+          "min": 17014.5,
+          "avg": 17806.0,
+          "max": 17960.7
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2019.0,
+          "max": 3052.0
+        },
+        "temp_edge_c": {
+          "min": 53.0,
+          "avg": 55.9,
+          "max": 57.0
+        },
+        "temp_junction_c": {
+          "min": 54.0,
+          "avg": 78.2,
+          "max": 84.0
+        },
+        "temp_mem_c": {
+          "min": 60.0,
+          "avg": 63.5,
+          "max": 65.0
+        },
+        "vram_used_mib": {
+          "min": 5152.9,
+          "avg": 6325.1,
+          "max": 6737.7
+        }
+      },
+      "gpu_clients_after": [
+        {
+          "process": "python",
+          "owner": "bin",
+          "vram_mib": 1012.4,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "images_ok": 4,
+    "images_failed": 0,
+    "seconds_per_image_median": 7.655,
+    "iterations_per_second_median": 4.43,
+    "first_image_seconds_including_load": 11.818,
+    "vram_peak_mib_max": 7974.8,
+    "gpu_power_w_avg": 186.7,
+    "gpu_power_w_max": 248.0,
+    "gpu_temp_junction_c_max": 84.0,
+    "gpu_busy_percent_avg": 87.9
+  },
+  "notes": "",
+  "launch": {
+    "args": [
+      "main.py",
+      "--listen",
+      "127.0.0.1",
+      "--port",
+      "8199",
+      "--cuda-device",
+      "0",
+      "--output-directory",
+      "<temp-workdir>/output",
+      "--temp-directory",
+      "<temp-workdir>/temp",
+      "--user-directory",
+      "<temp-workdir>/user",
+      "--input-directory",
+      "<temp-workdir>/input",
+      "--database-url",
+      "sqlite:///:memory:",
+      "--disable-all-custom-nodes",
+      "--disable-auto-launch",
+      "--fp32-vae"
+    ],
+    "env": {
+      "HIP_VISIBLE_DEVICES": "0",
+      "MIOPEN_FIND_MODE": "FAST",
+      "COMFYUI_ENABLE_MIOPEN": "1"
+    }
+  },
+  "comfyui_version": "0.46.3",
+  "pytorch_version": "2.14.1+rocm7.2",
+  "devices": [
+    {
+      "name": "cuda:0 AMD Radeon RX 9070 : native",
+      "type": "cuda",
+      "vram_total_mib": 16304
+    }
+  ],
+  "raw_samples_file": "comfyui-sdxl-base.samples.json",
+  "outputs_deleted": true
+}

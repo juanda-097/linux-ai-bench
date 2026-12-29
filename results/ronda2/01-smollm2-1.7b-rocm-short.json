@@ -1,0 +1,717 @@
+{
+  "schema_version": "0.2.0",
+  "harness_version": "0.2.0",
+  "is_example_placeholder": false,
+  "dry_run": false,
+  "created_at": "2026-12-29T18:15:07+00:00",
+  "author": "Juan David Jaramillo Ortiz",
+  "backend": "ollama",
+  "llama_cpp_backend": null,
+  "model": "smollm2:1.7b-instruct-q8_0",
+  "parameters": {
+    "runs": 3,
+    "warmup_runs": 1,
+    "prompt_tokens": 512,
+    "gen_tokens": 128,
+    "gpu_layers": 999,
+    "vram_device": "0000:03:00.0",
+    "num_ctx": 4096,
+    "vary_prompt": true,
+    "prompt_label": "short",
+    "sample_interval_s": 0.25,
+    "timeout_s": 900,
+    "prompt": "Explain in three short paragraphs why reproducible benchmarks matter for comparing local AI software on Linux.",
+    "ollama_options": {
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "software": {
+    "kernel": "7.4.0-pikaos",
+    "python": "3.14.8",
+    "mesa": "Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+    "rocm": "7.2 (bundled with Ollama)",
+    "amd_smi": null,
+    "amdgpu_driver": "in-kernel (no version file)"
+  },
+  "engine": {
+    "ollama_version": "0.40.18",
+    "model": {
+      "format": "gguf",
+      "family": "llama",
+      "parameter_size": "1.7B",
+      "parameter_count": 1711376384,
+      "quantization_level": "Q8_0",
+      "architecture": "llama",
+      "context_length_train": 8192,
+      "block_count": 24,
+      "embedding_length": 2048,
+      "license": "apache-2.0"
+    },
+    "loaded_model": {
+      "size_mib": 2570.4,
+      "size_vram_mib": 2570.4,
+      "vram_fraction": 1.0,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    },
+    "llama_server_backends": {
+      "llama-b13269": [
+        "llama-b13269/libggml-cpu-zen4.so",
+        "llama-b13269/libggml-rpc.so",
+        "llama-b13269/libggml-vulkan.so"
+      ],
+      "ollama": [
+        "ollama/libggml-cpu-zen4.so",
+        "rocm_v7_2/libggml-hip.so"
+      ]
+    },
+    "log_summary": {
+      "lines": [
+        "common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16092 + (2570 =  1734 +     768 +      68) +       -2358 |",
+        "llama_prepare_model_devices: using device ROCm0 (AMD Radeon RX 9070) (0000:03:00.0) - 16092 MiB free",
+        "load_tensors: offloading output layer to GPU",
+        "load_tensors: offloading 23 repeating layers to GPU",
+        "load_tensors: offloaded 25/25 layers to GPU",
+        "load_tensors:   CPU_Mapped model buffer size =   102.00 MiB",
+        "load_tensors:        ROCm0 model buffer size =  1734.38 MiB",
+        "llama_context: n_ctx                 = 4096",
+        "llama_kv_cache:      ROCm0 KV buffer size =   768.00 MiB",
+        "sched_reserve:      ROCm0 compute buffer size =    68.01 MiB",
+        "sched_reserve:  ROCm_Host compute buffer size =    20.02 MiB",
+        "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096"
+      ]
+    }
+  },
+  "gpu_backend": "rocm",
+  "test_id": "01-smollm2-1.7b-rocm-short",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 57.1,
+    "gtt_used_mib": 16426.1,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 16416.1
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ]
+  },
+  "raw_samples_file": "01-smollm2-1.7b-rocm-short.samples.json",
+  "planned_command": {
+    "http": "POST http://127.0.0.1:11434/api/generate",
+    "model": "smollm2:1.7b-instruct-q8_0",
+    "num_predict": 128
+  },
+  "system": {
+    "schema_version": "0.1.0",
+    "collected_at": "2026-12-29T18:15:08+00:00",
+    "distro": {
+      "name": "PikaOS",
+      "pretty_name": "PikaOS 4",
+      "version_id": "4",
+      "id": "pika"
+    },
+    "kernel": "7.4.0-pikaos",
+    "cpu": {
+      "model": "AMD Ryzen 5 9600X 6-Core Processor",
+      "physical_cores": 6,
+      "logical_threads": 6,
+      "architecture": "x86_64"
+    },
+    "memory": {
+      "total_mib": 46964.9,
+      "available_mib": 20918.1
+    },
+    "gpus": {
+      "drm": [
+        {
+          "card": "card1",
+          "vendor_id": "0x1002",
+          "device_id": "0x7550",
+          "driver": "amdgpu",
+          "vram_total_mib": 16304.0
+        },
+        {
+          "card": "card2",
+          "vendor_id": "0x1002",
+          "device_id": "0x13c0",
+          "driver": "amdgpu",
+          "vram_total_mib": 512.0
+        }
+      ],
+      "lspci": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "03:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Navi 48 [Radeon RX 9070/9070 XT/9070 GRE] [1002:7550] (rev c3)",
+          "10:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Granite Ridge [Radeon 610M] [1002:13c0] (rev c6)"
+        ]
+      },
+      "rocm_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "vulkaninfo": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "GPU0:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+          "deviceName         = AMD Ryzen 5 9600X 6-Core Processor (RADV RAPHAEL_MENDOCINO)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU1:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU",
+          "deviceName         = AMD Radeon RX 9070 (RADV GFX1201)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU2:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_CPU",
+          "deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)",
+          "driverName         = llvmpipe",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624) (LLVM 21.1.8)",
+          "conformanceVersion = 1.3.1.1"
+        ]
+      },
+      "nvidia_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "sycl_ls": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      }
+    },
+    "python": "3.14.8"
+  },
+  "runs": [
+    {
+      "run_index": 1,
+      "warmup": true,
+      "prompt_tokens_per_second": 1635.32,
+      "generation_tokens_per_second": 205.12,
+      "latency_ms": 947.11,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 2890.7,
+      "vram_baseline_mib": 57.1,
+      "vram_increase_mib": 2833.6,
+      "load_duration_ms": 915.31,
+      "prompt_eval_duration_ms": 31.8,
+      "eval_duration_ms": 624.03,
+      "total_duration_ms": 1575.22,
+      "wall_time_ms": 1582.09,
+      "prompt_eval_count": 52,
+      "eval_count": 128,
+      "prompt_chars": 128,
+      "ram_peak_used_mib": 26085.1,
+      "telemetry": {
+        "samples": 9,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5230.5,
+          "avg": 5337.9,
+          "max": 5421.9
+        },
+        "cpu_percent": {
+          "min": 28.6,
+          "avg": 55.0,
+          "max": 74.4
+        },
+        "cpu_temp_c": {
+          "min": 68.4,
+          "avg": 69.3,
+          "max": 70.2
+        },
+        "gpu_busy_percent": {
+          "min": 2.0,
+          "avg": 43.0,
+          "max": 97.0
+        },
+        "gtt_used_mib": {
+          "min": 16426.1,
+          "avg": 16430.8,
+          "max": 16432.2
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 930.9,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 21.6,
+          "max": 61.0
+        },
+        "power_w": {
+          "min": 21.0,
+          "avg": 86.3,
+          "max": 184.0
+        },
+        "ram_used_mib": {
+          "min": 25891.6,
+          "avg": 26023.8,
+          "max": 26085.1
+        },
+        "sclk_mhz": {
+          "min": 15.0,
+          "avg": 1644.7,
+          "max": 3072.0
+        },
+        "temp_edge_c": {
+          "min": 40.0,
+          "avg": 41.3,
+          "max": 44.0
+        },
+        "temp_junction_c": {
+          "min": 40.0,
+          "avg": 45.9,
+          "max": 58.0
+        },
+        "temp_mem_c": {
+          "min": 40.0,
+          "avg": 42.4,
+          "max": 48.0
+        },
+        "vram_used_mib": {
+          "min": 57.1,
+          "avg": 1658.7,
+          "max": 2890.7
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 16416.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 2730.8,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 1,
+      "warmup": false,
+      "prompt_tokens_per_second": 6335.53,
+      "generation_tokens_per_second": 204.11,
+      "latency_ms": 11.19,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 2890.9,
+      "vram_baseline_mib": 2890.7,
+      "vram_increase_mib": 0.2,
+      "load_duration_ms": 3.3,
+      "prompt_eval_duration_ms": 7.89,
+      "eval_duration_ms": 627.11,
+      "total_duration_ms": 651.61,
+      "wall_time_ms": 656.99,
+      "prompt_eval_count": 50,
+      "eval_count": 128,
+      "prompt_chars": 121,
+      "ram_peak_used_mib": 26101.9,
+      "telemetry": {
+        "samples": 5,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5278.6,
+          "avg": 5324.2,
+          "max": 5380.8
+        },
+        "cpu_percent": {
+          "min": 72.4,
+          "avg": 73.4,
+          "max": 74.8
+        },
+        "cpu_temp_c": {
+          "min": 70.5,
+          "avg": 70.8,
+          "max": 71.0
+        },
+        "gpu_busy_percent": {
+          "min": 3.0,
+          "avg": 55.8,
+          "max": 93.0
+        },
+        "gtt_used_mib": {
+          "min": 16432.2,
+          "avg": 16432.2,
+          "max": 16432.2
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 34.2,
+          "max": 59.0
+        },
+        "power_w": {
+          "min": 40.0,
+          "avg": 122.0,
+          "max": 182.0
+        },
+        "ram_used_mib": {
+          "min": 26060.9,
+          "avg": 26084.5,
+          "max": 26101.9
+        },
+        "sclk_mhz": {
+          "min": 21.0,
+          "avg": 1799.0,
+          "max": 3086.0
+        },
+        "temp_edge_c": {
+          "min": 44.0,
+          "avg": 44.2,
+          "max": 45.0
+        },
+        "temp_junction_c": {
+          "min": 51.0,
+          "avg": 54.8,
+          "max": 59.0
+        },
+        "temp_mem_c": {
+          "min": 47.0,
+          "avg": 47.8,
+          "max": 48.0
+        },
+        "vram_used_mib": {
+          "min": 2890.7,
+          "avg": 2890.8,
+          "max": 2890.9
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 16416.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 2731.1,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 2,
+      "warmup": false,
+      "prompt_tokens_per_second": 6280.62,
+      "generation_tokens_per_second": 209.29,
+      "latency_ms": 10.13,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 2891.1,
+      "vram_baseline_mib": 2890.9,
+      "vram_increase_mib": 0.2,
+      "load_duration_ms": 2.17,
+      "prompt_eval_duration_ms": 7.96,
+      "eval_duration_ms": 611.6,
+      "total_duration_ms": 632.99,
+      "wall_time_ms": 641.45,
+      "prompt_eval_count": 50,
+      "eval_count": 128,
+      "prompt_chars": 121,
+      "ram_peak_used_mib": 26144.1,
+      "telemetry": {
+        "samples": 5,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5289.4,
+          "avg": 5311.5,
+          "max": 5334.5
+        },
+        "cpu_percent": {
+          "min": 73.1,
+          "avg": 80.1,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 71.1,
+          "avg": 71.3,
+          "max": 71.5
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 56.8,
+          "max": 95.0
+        },
+        "gtt_used_mib": {
+          "min": 16432.2,
+          "avg": 16432.2,
+          "max": 16432.2
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 35.2,
+          "max": 60.0
+        },
+        "power_w": {
+          "min": 40.0,
+          "avg": 126.2,
+          "max": 188.0
+        },
+        "ram_used_mib": {
+          "min": 26093.4,
+          "avg": 26120.5,
+          "max": 26144.1
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1822.8,
+          "max": 3107.0
+        },
+        "temp_edge_c": {
+          "min": 44.0,
+          "avg": 44.8,
+          "max": 45.0
+        },
+        "temp_junction_c": {
+          "min": 49.0,
+          "avg": 55.6,
+          "max": 61.0
+        },
+        "temp_mem_c": {
+          "min": 46.0,
+          "avg": 47.8,
+          "max": 50.0
+        },
+        "vram_used_mib": {
+          "min": 2890.9,
+          "avg": 2891.0,
+          "max": 2891.1
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 16416.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 2731.3,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 3,
+      "warmup": false,
+      "prompt_tokens_per_second": 6409.43,
+      "generation_tokens_per_second": 205.13,
+      "latency_ms": 9.02,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 2891.4,
+      "vram_baseline_mib": 2891.1,
+      "vram_increase_mib": 0.3,
+      "load_duration_ms": 1.22,
+      "prompt_eval_duration_ms": 7.8,
+      "eval_duration_ms": 623.98,
+      "total_duration_ms": 641.23,
+      "wall_time_ms": 649.98,
+      "prompt_eval_count": 50,
+      "eval_count": 128,
+      "prompt_chars": 121,
+      "ram_peak_used_mib": 26162.8,
+      "telemetry": {
+        "samples": 5,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5242.8,
+          "avg": 5301.0,
+          "max": 5338.3
+        },
+        "cpu_percent": {
+          "min": 70.9,
+          "avg": 80.1,
+          "max": 100.0
+        },
+        "cpu_temp_c": {
+          "min": 71.5,
+          "avg": 71.6,
+          "max": 71.6
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 55.8,
+          "max": 96.0
+        },
+        "gtt_used_mib": {
+          "min": 16432.2,
+          "avg": 16432.2,
+          "max": 16432.2
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 34.4,
+          "max": 60.0
+        },
+        "power_w": {
+          "min": 40.0,
+          "avg": 125.8,
+          "max": 190.0
+        },
+        "ram_used_mib": {
+          "min": 26135.5,
+          "avg": 26149.5,
+          "max": 26162.8
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1829.8,
+          "max": 3121.0
+        },
+        "temp_edge_c": {
+          "min": 45.0,
+          "avg": 45.2,
+          "max": 46.0
+        },
+        "temp_junction_c": {
+          "min": 51.0,
+          "avg": 56.8,
+          "max": 61.0
+        },
+        "temp_mem_c": {
+          "min": 48.0,
+          "avg": 49.6,
+          "max": 50.0
+        },
+        "vram_used_mib": {
+          "min": 2891.1,
+          "avg": 2891.3,
+          "max": 2891.4
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 16416.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 2731.6,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "measured_runs_ok": 3,
+    "measured_runs_failed": 0,
+    "prompt_tokens_per_second_median": 6335.53,
+    "generation_tokens_per_second_median": 205.13,
+    "latency_ms_median": 10.13,
+    "vram_peak_mib_max": 2891.4,
+    "load_duration_ms_first_run": 915.31,
+    "prompt_eval_duration_ms_median": 7.89,
+    "eval_duration_ms_median": 623.98,
+    "total_duration_ms_median": 641.23,
+    "wall_time_ms_median": 649.98,
+    "vram_increase_mib_first_run": 2833.6
+  },
+  "notes": "Review before publishing: remove personal paths, check that the backend really used the GPU (engine logs), and confirm model file and quantization.",
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 2891.4,
+    "gtt_used_mib": 16432.2,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 16416.1
+      },
+      {
+        "process": "llama-server",
+        "owner": "ollama-system",
+        "vram_mib": 2731.6,
+        "gtt_mib": 8.1
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ]
+  }
+}

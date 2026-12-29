@@ -1,0 +1,231 @@
+{
+  "schema": "linux-ai-bench lora result 0.1",
+  "created_at": "2026-12-29T18:54:31+00:00",
+  "model": "SmolLM2-135M",
+  "settings": {
+    "steps": 30,
+    "warmup_steps": 5,
+    "batch": 4,
+    "seq": 512,
+    "rank": 16,
+    "dtype": "bf16"
+  },
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 69.8,
+    "gtt_used_mib": 535.5,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ],
+    "free": true,
+    "reasons": []
+  },
+  "versions": {
+    "torch": "2.14.1+rocm7.2",
+    "hip": "7.2.53211",
+    "transformers": "5.24.1",
+    "peft": "0.22.0"
+  },
+  "gpu_name": "AMD Radeon RX 9070",
+  "parameters": {
+    "trainable": 1843200,
+    "total": 136358208,
+    "trainable_percent": 1.352
+  },
+  "load_seconds": 0.431,
+  "step_seconds": [
+    0.0948,
+    0.0947,
+    0.0947,
+    0.0947,
+    0.0947,
+    0.0944,
+    0.0945,
+    0.0946,
+    0.0949,
+    0.0957,
+    0.0958,
+    0.0969,
+    0.0975,
+    0.0977,
+    0.0974,
+    0.0974,
+    0.098,
+    0.0977,
+    0.0977,
+    0.0975,
+    0.0975,
+    0.0978,
+    0.0978,
+    0.0978,
+    0.0977,
+    0.0976,
+    0.0979,
+    0.0979,
+    0.0979,
+    0.098
+  ],
+  "losses": [
+    0.4482,
+    0.4428,
+    0.4378,
+    0.4318,
+    0.4268,
+    0.4225,
+    0.4166,
+    0.4104,
+    0.4047,
+    0.3995,
+    0.395,
+    0.3891,
+    0.3833,
+    0.3784,
+    0.3725,
+    0.3674,
+    0.362,
+    0.3564,
+    0.3505,
+    0.3442,
+    0.3382,
+    0.3312,
+    0.325,
+    0.3185,
+    0.3117,
+    0.3044,
+    0.2979,
+    0.2903,
+    0.2832,
+    0.2761
+  ],
+  "summary": {
+    "step_seconds_median": 0.0975,
+    "steps_per_second": 10.257,
+    "tokens_per_second": 21006.4,
+    "loss_first": 0.4482,
+    "loss_last": 0.2761,
+    "torch_peak_allocated_mib": 3332.8,
+    "torch_peak_reserved_mib": 3826.0,
+    "vram_peak_mib_sysfs": 4306.3,
+    "gpu_power_w_avg": 172.3,
+    "gpu_power_w_max": 222.0
+  },
+  "telemetry": {
+    "samples": 42,
+    "interval_s": 0.1,
+    "cpu_freq_mhz": {
+      "min": 1429.8,
+      "avg": 3612.5,
+      "max": 5423.4
+    },
+    "cpu_percent": {
+      "min": 0.0,
+      "avg": 25.9,
+      "max": 34.4
+    },
+    "cpu_temp_c": {
+      "min": 73.4,
+      "avg": 74.7,
+      "max": 75.8
+    },
+    "gpu_busy_percent": {
+      "min": 0.0,
+      "avg": 82.0,
+      "max": 100.0
+    },
+    "gtt_used_mib": {
+      "min": 541.6,
+      "avg": 541.6,
+      "max": 541.6
+    },
+    "mclk_mhz": {
+      "min": 96.0,
+      "avg": 1119.7,
+      "max": 1258.0
+    },
+    "mem_busy_percent": {
+      "min": 0.0,
+      "avg": 23.3,
+      "max": 36.0
+    },
+    "power_w": {
+      "min": 12.0,
+      "avg": 172.3,
+      "max": 222.0
+    },
+    "ram_used_mib": {
+      "min": 9145.7,
+      "avg": 9606.9,
+      "max": 9652.3
+    },
+    "sclk_mhz": {
+      "min": 0.0,
+      "avg": 2316.9,
+      "max": 2815.0
+    },
+    "temp_edge_c": {
+      "min": 48.0,
+      "avg": 52.8,
+      "max": 55.0
+    },
+    "temp_junction_c": {
+      "min": 48.0,
+      "avg": 69.3,
+      "max": 79.0
+    },
+    "temp_mem_c": {
+      "min": 50.0,
+      "avg": 55.6,
+      "max": 58.0
+    },
+    "vram_used_mib": {
+      "min": 558.3,
+      "avg": 3768.9,
+      "max": 4306.3
+    }
+  },
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 4306.3,
+    "gtt_used_mib": 541.6,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "python",
+        "owner": "bin",
+        "vram_mib": 4185.2,
+        "gtt_mib": 8.1,
+        "vram_resident_mib": 4185.2
+      },
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 2.1,
+        "gtt_mib": 525.6,
+        "vram_resident_mib": 4254.6
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0,
+        "vram_resident_mib": 0.0
+      }
+    ]
+  }
+}

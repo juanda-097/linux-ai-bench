@@ -1,0 +1,80 @@
+{
+  "round": 3,
+  "date": "2026-12-29",
+  "gpu": "AMD Radeon RX 9070 16 GB (gfx1201)",
+  "engine": "Ollama 0.40.18",
+  "text": {
+    "phi4:14b": {
+      "rocm_short_gen": 53.93,
+      "rocm_long_gen": 52.82,
+      "vulkan_short_gen": 60.48,
+      "vulkan_long_gen": 59.14,
+      "rocm_short_pp": 1063.65,
+      "vulkan_short_pp": 574.54,
+      "vram_fraction": 1
+    },
+    "gpt-oss:20b": {
+      "think": "low",
+      "rocm_short_gen": 109.81,
+      "rocm_long_gen": 107.71,
+      "vulkan_short_gen": 126.2,
+      "vulkan_long_gen": 126.75,
+      "vram_fraction": 1
+    }
+  },
+  "comfyui_sdxl_base": {
+    "seconds_per_image_median": 7.655,
+    "it_s": 4.43,
+    "first_image_s": 11.818,
+    "vram_peak_mib": 7974.8,
+    "power_avg_w": 186.7,
+    "power_max_w": 248,
+    "junction_max_c": 84,
+    "resolution": "1024x1024",
+    "steps": 25,
+    "invalid_cached_attempt": "discarded: fixed seed reused the ComfyUI cache"
+  },
+  "issues": [
+    {
+      "model": "gemma4:26b-a4b-it-qat",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/33246",
+      "reproduced": false,
+      "note": "Vulkan faster than ROCm, coherent output, 96.9% in VRAM"
+    },
+    {
+      "model": "phi4:14b",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/26663",
+      "reproduced": false,
+      "note": "Vulkan decode faster than ROCm"
+    },
+    {
+      "model": "olmo-3:7b-instruct",
+      "url": "https://github.com/ollama/ollama/issues/17895",
+      "reproduced": false,
+      "note": "coherent summaries up to 26916 prompt tokens on ROCm and Vulkan"
+    },
+    {
+      "model": "gemma4 12B",
+      "url": "https://github.com/ollama/ollama/issues/17498",
+      "reproduced": null,
+      "note": "not tested"
+    }
+  ],
+  "context_scaling_olmo3_7b": {
+    "rocm": {
+      "3216": 79.57,
+      "13486": 64.24,
+      "26916": 54.53
+    },
+    "vulkan": {
+      "3216": 90.97,
+      "13486": 71.39,
+      "26916": 58.48
+    }
+  },
+  "invalid_runs": [
+    "OLMo 3 7B ROCm ctx4k (first attempt): another local llama-server loaded its model during the test; discarded and rerun"
+  ],
+  "published": false,
+  "ai_assistance": "Made with help from Grok Bot."
+}

@@ -1,0 +1,45 @@
+{
+  "round": 4,
+  "date": "2026-12-29",
+  "whisper": {
+    "engine": "transformers 5.24.1 + torch 2.14.1+rocm7.2",
+    "model": "openai/whisper-large-v3-turbo",
+    "seconds_per_clip_median": 0.086,
+    "speed_vs_realtime": 60.8,
+    "wer_mean": 0,
+    "vram_peak_mib": 2386.1,
+    "audio": "Common Voice 17.0 es dev, CC0"
+  },
+  "vision": {
+    "model": "gemma4:26b-a4b-it-qat",
+    "backend": "rocm",
+    "wall_seconds_median": 0.544,
+    "gen_tok_s": 93.13,
+    "objects_found": "4/5",
+    "missed": "lake"
+  },
+  "spill": {
+    "qwen3.6:35b-a3b rocm short": {
+      "vram_fraction": 0.648,
+      "gen": 56.31
+    },
+    "qwen3.6:35b-a3b vulkan short": {
+      "vram_fraction": 0.655,
+      "gen": 62.27
+    },
+    "gemma4:31b rocm short": {
+      "layers_on_gpu": "44/61",
+      "gen": 8.15
+    }
+  },
+  "energy_file": "results/ronda4/energy.json",
+  "lora": {
+    "model": "SmolLM2-135M",
+    "steps_per_second": 10.257,
+    "tokens_per_second": 21006.4,
+    "torch_peak_allocated_mib": 3332.8,
+    "sysfs_vram_peak_mib": 4306.3
+  },
+  "published": false,
+  "ai_assistance": "Made with help from Grok Bot."
+}

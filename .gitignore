@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Results: reviewed rounds are tracked; raw logs, invalid runs and scratch output are not.
+results/*
+!results/EXAMPLE_placeholder.json
+!results/summary.json
+!results/ronda2/
+!results/ronda3/
+!results/ronda4/
+*.log
+results/**/invalid/
+
+# Privacy audit captures (never commit raw traffic)
+*.pcap
+*.pcapng
+audit-*
+
+# Models (large, third-party licenses)
+*.gguf
+models/
+models-ollama/
+models-src/
+
+# Secrets and local settings
+.env
+*.key
+*_key
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,467 @@
+{
+  "suite": "ronda3-rx9070",
+  "started_at": "2026-12-29T18:35:07+00:00",
+  "device": "0000:03:00.0",
+  "tests": [
+    {
+      "id": "01-phi4-14b-rocm-short",
+      "server": "rocm",
+      "model": "phi4:14b",
+      "prompt": "short",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 12.4,
+      "exit_code": 0,
+      "result_file": "01-phi4-14b-rocm-short.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "02-phi4-14b-rocm-long",
+      "server": "rocm",
+      "model": "phi4:14b",
+      "prompt": "long",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 10.6,
+      "exit_code": 0,
+      "result_file": "02-phi4-14b-rocm-long.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "03-phi4-14b-vulkan-short",
+      "server": "vulkan",
+      "model": "phi4:14b",
+      "prompt": "short",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 10.4,
+      "exit_code": 0,
+      "result_file": "03-phi4-14b-vulkan-short.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "04-phi4-14b-vulkan-long",
+      "server": "vulkan",
+      "model": "phi4:14b",
+      "prompt": "long",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 10.3,
+      "exit_code": 0,
+      "result_file": "04-phi4-14b-vulkan-long.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "05-gpt-oss-20b-rocm-short",
+      "server": "rocm",
+      "model": "gpt-oss:20b",
+      "prompt": "short",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 8.7,
+      "exit_code": 0,
+      "result_file": "05-gpt-oss-20b-rocm-short.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "06-gpt-oss-20b-rocm-long",
+      "server": "rocm",
+      "model": "gpt-oss:20b",
+      "prompt": "long",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 7.7,
+      "exit_code": 0,
+      "result_file": "06-gpt-oss-20b-rocm-long.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "07-gpt-oss-20b-vulkan-short",
+      "server": "vulkan",
+      "model": "gpt-oss:20b",
+      "prompt": "short",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 7.1,
+      "exit_code": 0,
+      "result_file": "07-gpt-oss-20b-vulkan-short.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    },
+    {
+      "id": "08-gpt-oss-20b-vulkan-long",
+      "server": "vulkan",
+      "model": "gpt-oss:20b",
+      "prompt": "long",
+      "gpu_before": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ],
+        "free": true,
+        "reasons": []
+      },
+      "duration_s": 6.5,
+      "exit_code": 0,
+      "result_file": "08-gpt-oss-20b-vulkan-long.json",
+      "gpu_after_unload": {
+        "card": "card1",
+        "pci": "0000:03:00.0",
+        "vram_used_mib": 57.1,
+        "gtt_used_mib": 537.7,
+        "runtime_status": "active",
+        "clients": [
+          {
+            "process": "llama-server",
+            "owner": "other-local-server",
+            "vram_mib": 4.1,
+            "gtt_mib": 527.7
+          },
+          {
+            "process": "Xwayland",
+            "owner": "bin",
+            "vram_mib": 0.0,
+            "gtt_mib": 2.0
+          }
+        ]
+      },
+      "status": "done"
+    }
+  ],
+  "stopped_reason": null,
+  "servers": {
+    "rocm": {
+      "port": 11434,
+      "env": {
+        "OLLAMA_VULKAN": "false",
+        "ROCR_VISIBLE_DEVICES": "0",
+        "HIP_VISIBLE_DEVICES": "0"
+      },
+      "discovery": [
+        "\"inference compute\" id=0 filter_id=0 library=ROCm compute=gfx1201 name=ROCm0 description=\"AMD Radeon RX 9070\" libdirs=ollama,rocm_v7_2 driver=0.0 pci_id=0000:03:00.0 type=discrete total=\"15.9 GiB\" available=\"15.9 GiB\""
+      ],
+      "log": "ollama-rocm-11434.log"
+    },
+    "vulkan": {
+      "port": 11441,
+      "env": {
+        "OLLAMA_VULKAN": "true",
+        "ROCR_VISIBLE_DEVICES": "-1",
+        "GGML_VK_VISIBLE_DEVICES": "1"
+      },
+      "discovery": [
+        "\"inference compute\" id=0 filter_id=1 library=Vulkan compute=0.0 name=Vulkan0 description=\"AMD Radeon RX 9070 (RADV GFX1201)\" libdirs=ollama,vulkan driver=0.0 pci_id=0000:03:00.0 type=discrete total=\"15.9 GiB\" available=\""
+      ],
+      "log": "ollama-vulkan-11441.log"
+    }
+  },
+  "finished_at": "2026-12-29T18:36:48+00:00"
+}

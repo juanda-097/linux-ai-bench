@@ -1,0 +1,726 @@
+{
+  "schema_version": "0.2.0",
+  "harness_version": "0.2.0",
+  "is_example_placeholder": false,
+  "dry_run": false,
+  "created_at": "2026-12-29T18:35:51+00:00",
+  "author": "Juan David Jaramillo Ortiz",
+  "backend": "ollama",
+  "llama_cpp_backend": null,
+  "model": "phi4:14b",
+  "parameters": {
+    "runs": 3,
+    "warmup_runs": 1,
+    "prompt_tokens": 512,
+    "gen_tokens": 128,
+    "gpu_layers": 999,
+    "vram_device": "0000:03:00.0",
+    "num_ctx": 4096,
+    "vary_prompt": true,
+    "think": "default",
+    "prompt_label": "long",
+    "sample_interval_s": 0.25,
+    "timeout_s": 900,
+    "prompt": "Read the following text carefully.\n\nThe small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. \n\nSummarize the text in three sentences.",
+    "ollama_options": {
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "software": {
+    "kernel": "7.4.0-pikaos",
+    "python": "3.14.8",
+    "mesa": "Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+    "rocm": "7.2 (bundled with Ollama)",
+    "amd_smi": null,
+    "amdgpu_driver": "in-kernel (no version file)"
+  },
+  "engine": {
+    "ollama_version": "0.40.18",
+    "model": {
+      "format": "gguf",
+      "family": "phi3",
+      "parameter_size": "14.7B",
+      "parameter_count": 14659507200,
+      "quantization_level": "Q4_K_M",
+      "architecture": "phi3",
+      "context_length_train": 16384,
+      "block_count": 40,
+      "embedding_length": 5120,
+      "license": "mit"
+    },
+    "loaded_model": {
+      "size_mib": 9303.7,
+      "size_vram_mib": 9303.7,
+      "vram_fraction": 1.0,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    },
+    "llama_server_backends": {
+      "llama-b13269": [
+        "llama-b13269/libggml-cpu-zen4.so",
+        "llama-b13269/libggml-rpc.so",
+        "llama-b13269/libggml-vulkan.so"
+      ],
+      "ollama": [
+        "ollama/libggml-cpu-zen4.so",
+        "vulkan/libggml-vulkan.so"
+      ]
+    },
+    "log_summary": {
+      "lines": [
+        "common_memory_breakdown_print: |   - Vulkan0 (RX 9070 (RADV GFX1201)) | 16304 = 16246 + (9303 =  8354 +     800 +     149) +       -9246 |",
+        "llama_prepare_model_devices: using device Vulkan0 (AMD Radeon RX 9070 (RADV GFX1201)) (0000:03:00.0) - 16246 MiB free",
+        "load_tensors: offloading output layer to GPU",
+        "load_tensors: offloading 39 repeating layers to GPU",
+        "load_tensors: offloaded 41/41 layers to GPU",
+        "load_tensors:   CPU_Mapped model buffer size =   275.62 MiB",
+        "load_tensors:      Vulkan0 model buffer size =  8354.71 MiB",
+        "llama_context: n_ctx                 = 4096",
+        "llama_kv_cache:    Vulkan0 KV buffer size =   800.00 MiB",
+        "sched_reserve:    Vulkan0 compute buffer size =   149.01 MiB",
+        "sched_reserve: Vulkan_Host compute buffer size =    44.03 MiB",
+        "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096"
+      ]
+    }
+  },
+  "gpu_backend": "vulkan",
+  "test_id": "04-phi4-14b-vulkan-long",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 57.1,
+    "gtt_used_mib": 537.7,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 527.7
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ]
+  },
+  "raw_samples_file": "04-phi4-14b-vulkan-long.samples.json",
+  "planned_command": {
+    "http": "POST http://127.0.0.1:11441/api/generate",
+    "model": "phi4:14b",
+    "num_predict": 128
+  },
+  "system": {
+    "schema_version": "0.1.0",
+    "collected_at": "2026-12-29T18:35:51+00:00",
+    "distro": {
+      "name": "PikaOS",
+      "pretty_name": "PikaOS 4",
+      "version_id": "4",
+      "id": "pika"
+    },
+    "kernel": "7.4.0-pikaos",
+    "cpu": {
+      "model": "AMD Ryzen 5 9600X 6-Core Processor",
+      "physical_cores": 6,
+      "logical_threads": 6,
+      "architecture": "x86_64"
+    },
+    "memory": {
+      "total_mib": 46964.9,
+      "available_mib": 37951.4
+    },
+    "gpus": {
+      "drm": [
+        {
+          "card": "card1",
+          "vendor_id": "0x1002",
+          "device_id": "0x7550",
+          "driver": "amdgpu",
+          "vram_total_mib": 16304.0
+        },
+        {
+          "card": "card2",
+          "vendor_id": "0x1002",
+          "device_id": "0x13c0",
+          "driver": "amdgpu",
+          "vram_total_mib": 512.0
+        }
+      ],
+      "lspci": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "03:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Navi 48 [Radeon RX 9070/9070 XT/9070 GRE] [1002:7550] (rev c3)",
+          "10:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Granite Ridge [Radeon 610M] [1002:13c0] (rev c6)"
+        ]
+      },
+      "rocm_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "vulkaninfo": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "GPU0:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+          "deviceName         = AMD Ryzen 5 9600X 6-Core Processor (RADV RAPHAEL_MENDOCINO)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU1:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU",
+          "deviceName         = AMD Radeon RX 9070 (RADV GFX1201)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU2:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_CPU",
+          "deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)",
+          "driverName         = llvmpipe",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624) (LLVM 21.1.8)",
+          "conformanceVersion = 1.3.1.1"
+        ]
+      },
+      "nvidia_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "sycl_ls": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      }
+    },
+    "python": "3.14.8"
+  },
+  "runs": [
+    {
+      "run_index": 1,
+      "warmup": true,
+      "prompt_tokens_per_second": 1645.16,
+      "generation_tokens_per_second": 59.25,
+      "latency_ms": 2117.0,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 9421.0,
+      "vram_baseline_mib": 57.1,
+      "vram_increase_mib": 9363.9,
+      "load_duration_ms": 1329.23,
+      "prompt_eval_duration_ms": 787.76,
+      "eval_duration_ms": 1367.07,
+      "total_duration_ms": 3489.73,
+      "wall_time_ms": 3494.54,
+      "prompt_eval_count": 1296,
+      "eval_count": 81,
+      "prompt_chars": 6206,
+      "response_excerpt": "The small library on Maple Street opens every morning at eight, where Marta, the librarian, organizes returned books on a wooden cart and checks them for loose pages. After lunch, children from a nearby school visit to read stories about rivers, mountains, and old trains. In winter, Marta clears the",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 9126.8,
+      "telemetry": {
+        "samples": 16,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2764.0,
+          "avg": 4629.4,
+          "max": 5434.8
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 29.9,
+          "max": 54.1
+        },
+        "cpu_temp_c": {
+          "min": 63.1,
+          "avg": 64.6,
+          "max": 65.4
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 56.4,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 537.7,
+          "avg": 565.5,
+          "max": 582.1
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 817.1,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 33.9,
+          "max": 84.0
+        },
+        "power_w": {
+          "min": 16.0,
+          "avg": 136.3,
+          "max": 260.0
+        },
+        "ram_used_mib": {
+          "min": 9019.4,
+          "avg": 9095.6,
+          "max": 9126.8
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 1522.4,
+          "max": 2842.0
+        },
+        "temp_edge_c": {
+          "min": 49.0,
+          "avg": 51.2,
+          "max": 54.0
+        },
+        "temp_junction_c": {
+          "min": 49.0,
+          "avg": 63.4,
+          "max": 77.0
+        },
+        "temp_mem_c": {
+          "min": 54.0,
+          "avg": 60.4,
+          "max": 68.0
+        },
+        "vram_used_mib": {
+          "min": 57.1,
+          "avg": 7472.2,
+          "max": 9421.0
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 9363.9,
+          "gtt_mib": 46.4
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 1,
+      "warmup": false,
+      "prompt_tokens_per_second": 1740.4,
+      "generation_tokens_per_second": 59.0,
+      "latency_ms": 744.12,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 9424.6,
+      "vram_baseline_mib": 9421.0,
+      "vram_increase_mib": 3.6,
+      "load_duration_ms": 0.61,
+      "prompt_eval_duration_ms": 743.51,
+      "eval_duration_ms": 1372.99,
+      "total_duration_ms": 2200.97,
+      "wall_time_ms": 2205.53,
+      "prompt_eval_count": 1294,
+      "eval_count": 81,
+      "prompt_chars": 6199,
+      "response_excerpt": "The small library on Maple Street opens every morning at eight, where Marta, the librarian, organizes returned books on a wooden cart and checks them for loose pages. After lunch, children from a nearby school visit to read stories about rivers, mountains, and old trains. In winter, Marta clears the",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 9672.0,
+      "telemetry": {
+        "samples": 11,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2258.1,
+          "avg": 4615.8,
+          "max": 5437.6
+        },
+        "cpu_percent": {
+          "min": 3.4,
+          "avg": 38.9,
+          "max": 50.0
+        },
+        "cpu_temp_c": {
+          "min": 63.1,
+          "avg": 63.7,
+          "max": 64.2
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 78.6,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 582.1,
+          "avg": 802.0,
+          "max": 850.9
+        },
+        "mclk_mhz": {
+          "min": 875.0,
+          "avg": 1188.4,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 49.6,
+          "max": 82.0
+        },
+        "power_w": {
+          "min": 41.0,
+          "avg": 182.0,
+          "max": 220.0
+        },
+        "ram_used_mib": {
+          "min": 9126.7,
+          "avg": 9571.5,
+          "max": 9672.0
+        },
+        "sclk_mhz": {
+          "min": 50.0,
+          "avg": 2133.0,
+          "max": 2847.0
+        },
+        "temp_edge_c": {
+          "min": 53.0,
+          "avg": 54.4,
+          "max": 55.0
+        },
+        "temp_junction_c": {
+          "min": 68.0,
+          "avg": 74.0,
+          "max": 79.0
+        },
+        "temp_mem_c": {
+          "min": 64.0,
+          "avg": 66.8,
+          "max": 70.0
+        },
+        "vram_used_mib": {
+          "min": 9421.0,
+          "avg": 9423.6,
+          "max": 9424.6
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 9367.5,
+          "gtt_mib": 315.2
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 2,
+      "warmup": false,
+      "prompt_tokens_per_second": 1692.88,
+      "generation_tokens_per_second": 59.14,
+      "latency_ms": 764.8,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 9424.7,
+      "vram_baseline_mib": 9424.6,
+      "vram_increase_mib": 0.1,
+      "load_duration_ms": 0.42,
+      "prompt_eval_duration_ms": 764.38,
+      "eval_duration_ms": 1369.73,
+      "total_duration_ms": 2169.16,
+      "wall_time_ms": 2173.91,
+      "prompt_eval_count": 1294,
+      "eval_count": 81,
+      "prompt_chars": 6199,
+      "response_excerpt": "The small library on Maple Street opens every morning at eight, where Marta, the librarian, organizes returned books on a wooden cart and checks them for loose pages. After lunch, children from a nearby school visit to read stories about rivers, mountains, and old trains. In winter, Marta clears the",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 9871.2,
+      "telemetry": {
+        "samples": 11,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 3405.6,
+          "avg": 4592.8,
+          "max": 5434.4
+        },
+        "cpu_percent": {
+          "min": 3.4,
+          "avg": 38.4,
+          "max": 48.0
+        },
+        "cpu_temp_c": {
+          "min": 62.6,
+          "avg": 63.1,
+          "max": 63.4
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 81.9,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 850.9,
+          "avg": 850.9,
+          "max": 850.9
+        },
+        "mclk_mhz": {
+          "min": 875.0,
+          "avg": 1188.4,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 49.5,
+          "max": 87.0
+        },
+        "power_w": {
+          "min": 30.0,
+          "avg": 186.1,
+          "max": 227.0
+        },
+        "ram_used_mib": {
+          "min": 9672.1,
+          "avg": 9833.6,
+          "max": 9871.2
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2185.4,
+          "max": 2879.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 54.7,
+          "max": 55.0
+        },
+        "temp_junction_c": {
+          "min": 69.0,
+          "avg": 75.9,
+          "max": 80.0
+        },
+        "temp_mem_c": {
+          "min": 64.0,
+          "avg": 67.8,
+          "max": 70.0
+        },
+        "vram_used_mib": {
+          "min": 9424.6,
+          "avg": 9424.7,
+          "max": 9424.7
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 9367.5,
+          "gtt_mib": 315.2
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 3,
+      "warmup": false,
+      "prompt_tokens_per_second": 1693.46,
+      "generation_tokens_per_second": 59.28,
+      "latency_ms": 764.43,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 9424.8,
+      "vram_baseline_mib": 9424.7,
+      "vram_increase_mib": 0.1,
+      "load_duration_ms": 0.31,
+      "prompt_eval_duration_ms": 764.12,
+      "eval_duration_ms": 1366.49,
+      "total_duration_ms": 2166.16,
+      "wall_time_ms": 2170.86,
+      "prompt_eval_count": 1294,
+      "eval_count": 81,
+      "prompt_chars": 6199,
+      "response_excerpt": "The small library on Maple Street opens every morning at eight, where Marta, the librarian, organizes returned books on a wooden cart and checks them for loose pages. After lunch, children from a nearby school visit to read stories about rivers, mountains, and old trains. In winter, Marta clears the",
+      "thinking_chars": null,
+      "ram_peak_used_mib": 10134.5,
+      "telemetry": {
+        "samples": 11,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 2579.2,
+          "avg": 4661.0,
+          "max": 5438.6
+        },
+        "cpu_percent": {
+          "min": 4.1,
+          "avg": 38.1,
+          "max": 48.0
+        },
+        "cpu_temp_c": {
+          "min": 62.2,
+          "avg": 62.6,
+          "max": 62.9
+        },
+        "gpu_busy_percent": {
+          "min": 5.0,
+          "avg": 81.5,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 850.9,
+          "avg": 850.9,
+          "max": 850.9
+        },
+        "mclk_mhz": {
+          "min": 875.0,
+          "avg": 1188.4,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 49.3,
+          "max": 83.0
+        },
+        "power_w": {
+          "min": 41.0,
+          "avg": 188.5,
+          "max": 242.0
+        },
+        "ram_used_mib": {
+          "min": 9868.0,
+          "avg": 10084.1,
+          "max": 10134.5
+        },
+        "sclk_mhz": {
+          "min": 39.0,
+          "avg": 2166.2,
+          "max": 2829.0
+        },
+        "temp_edge_c": {
+          "min": 54.0,
+          "avg": 55.1,
+          "max": 56.0
+        },
+        "temp_junction_c": {
+          "min": 70.0,
+          "avg": 76.3,
+          "max": 81.0
+        },
+        "temp_mem_c": {
+          "min": 66.0,
+          "avg": 68.7,
+          "max": 71.0
+        },
+        "vram_used_mib": {
+          "min": 9424.7,
+          "avg": 9424.8,
+          "max": 9424.8
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 9367.6,
+          "gtt_mib": 315.2
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "measured_runs_ok": 3,
+    "measured_runs_failed": 0,
+    "prompt_tokens_per_second_median": 1693.46,
+    "generation_tokens_per_second_median": 59.14,
+    "latency_ms_median": 764.43,
+    "vram_peak_mib_max": 9424.8,
+    "load_duration_ms_first_run": 1329.23,
+    "prompt_eval_duration_ms_median": 764.12,
+    "eval_duration_ms_median": 1369.73,
+    "total_duration_ms_median": 2169.16,
+    "wall_time_ms_median": 2173.91,
+    "vram_increase_mib_first_run": 9363.9
+  },
+  "notes": "Review before publishing: remove personal paths, check that the backend really used the GPU (engine logs), and confirm model file and quantization.",
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 9424.8,
+    "gtt_used_mib": 850.9,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "ollama-system",
+        "vram_mib": 9367.6,
+        "gtt_mib": 315.2
+      },
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 527.7
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ]
+  }
+}

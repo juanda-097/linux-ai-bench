@@ -1,0 +1,719 @@
+{
+  "schema_version": "0.2.0",
+  "harness_version": "0.2.0",
+  "is_example_placeholder": false,
+  "dry_run": false,
+  "created_at": "2026-12-29T18:16:14+00:00",
+  "author": "Juan David Jaramillo Ortiz",
+  "backend": "ollama",
+  "llama_cpp_backend": null,
+  "model": "gemma3:12b-q4_K_M",
+  "parameters": {
+    "runs": 3,
+    "warmup_runs": 1,
+    "prompt_tokens": 512,
+    "gen_tokens": 128,
+    "gpu_layers": 999,
+    "vram_device": "0000:03:00.0",
+    "num_ctx": 4096,
+    "vary_prompt": true,
+    "prompt_label": "long",
+    "sample_interval_s": 0.25,
+    "timeout_s": 900,
+    "prompt": "Read the following text carefully.\n\nThe small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. The small library on the corner of Maple Street opens every morning at eight. Marta, the librarian, arranges the returned books on a wooden cart and checks each one for loose pages. Children from the nearby school visit after lunch to read stories about rivers, mountains and old trains. In winter the windows fog up, so Marta wipes them with a cloth and turns on the yellow lamps. \n\nSummarize the text in three sentences.",
+    "ollama_options": {
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "software": {
+    "kernel": "7.4.0-pikaos",
+    "python": "3.14.8",
+    "mesa": "Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+    "rocm": "7.2 (bundled with Ollama)",
+    "amd_smi": null,
+    "amdgpu_driver": "in-kernel (no version file)"
+  },
+  "engine": {
+    "ollama_version": "0.40.18",
+    "model": {
+      "format": "gguf",
+      "family": "gemma3",
+      "parameter_size": "11.8B",
+      "parameter_count": 11766034176,
+      "quantization_level": "Q4_K_M",
+      "architecture": "gemma3",
+      "context_length_train": 131072,
+      "block_count": 48,
+      "embedding_length": 3840,
+      "license": "gemma"
+    },
+    "loaded_model": {
+      "size_mib": 7561.9,
+      "size_vram_mib": 7561.9,
+      "vram_fraction": 1.0,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    },
+    "llama_server_backends": {
+      "llama-b13269": [
+        "llama-b13269/libggml-cpu-zen4.so",
+        "llama-b13269/libggml-rpc.so",
+        "llama-b13269/libggml-vulkan.so"
+      ],
+      "ollama": [
+        "ollama/libggml-cpu-zen4.so",
+        "rocm_v7_2/libggml-hip.so"
+      ]
+    },
+    "log_summary": {
+      "lines": [
+        "llama_prepare_model_devices: using device ROCm0 (AMD Radeon RX 9070) (0000:03:00.0) - 16092 MiB free",
+        "load_tensors: offloading output layer to GPU",
+        "llama_context: n_ctx                 = 4096",
+        "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096",
+        "common_memory_breakdown_print: |   - ROCm0 (RX 9070)    | 16304 = 16092 + (7817 =  6956 +     736 +     125) +       -7605 |",
+        "load_tensors: offloading 47 repeating layers to GPU",
+        "load_tensors: offloaded 49/49 layers to GPU",
+        "load_tensors:   CPU_Mapped model buffer size =   787.69 MiB",
+        "load_tensors:        ROCm0 model buffer size =  6956.38 MiB",
+        "llama_kv_cache:      ROCm0 KV buffer size =   256.00 MiB",
+        "llama_kv_cache:      ROCm0 KV buffer size =   480.00 MiB",
+        "sched_reserve:      ROCm0 compute buffer size =   125.52 MiB",
+        "sched_reserve:  ROCm_Host compute buffer size =    35.53 MiB"
+      ]
+    }
+  },
+  "gpu_backend": "rocm",
+  "test_id": "08-gemma3-12b-rocm-long",
+  "gpu_before": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 57.1,
+    "gtt_used_mib": 537.7,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 527.7
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ]
+  },
+  "raw_samples_file": "08-gemma3-12b-rocm-long.samples.json",
+  "planned_command": {
+    "http": "POST http://127.0.0.1:11434/api/generate",
+    "model": "gemma3:12b-q4_K_M",
+    "num_predict": 128
+  },
+  "system": {
+    "schema_version": "0.1.0",
+    "collected_at": "2026-12-29T18:16:14+00:00",
+    "distro": {
+      "name": "PikaOS",
+      "pretty_name": "PikaOS 4",
+      "version_id": "4",
+      "id": "pika"
+    },
+    "kernel": "7.4.0-pikaos",
+    "cpu": {
+      "model": "AMD Ryzen 5 9600X 6-Core Processor",
+      "physical_cores": 6,
+      "logical_threads": 6,
+      "architecture": "x86_64"
+    },
+    "memory": {
+      "total_mib": 46964.9,
+      "available_mib": 36663.2
+    },
+    "gpus": {
+      "drm": [
+        {
+          "card": "card1",
+          "vendor_id": "0x1002",
+          "device_id": "0x7550",
+          "driver": "amdgpu",
+          "vram_total_mib": 16304.0
+        },
+        {
+          "card": "card2",
+          "vendor_id": "0x1002",
+          "device_id": "0x13c0",
+          "driver": "amdgpu",
+          "vram_total_mib": 512.0
+        }
+      ],
+      "lspci": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "03:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Navi 48 [Radeon RX 9070/9070 XT/9070 GRE] [1002:7550] (rev c3)",
+          "10:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Granite Ridge [Radeon 610M] [1002:13c0] (rev c6)"
+        ]
+      },
+      "rocm_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "vulkaninfo": {
+        "available": true,
+        "status": "ok",
+        "output": [
+          "GPU0:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+          "deviceName         = AMD Ryzen 5 9600X 6-Core Processor (RADV RAPHAEL_MENDOCINO)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU1:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU",
+          "deviceName         = AMD Radeon RX 9070 (RADV GFX1201)",
+          "driverName         = radv",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624)",
+          "conformanceVersion = 1.4.5.3",
+          "GPU2:",
+          "apiVersion         = 1.4.363",
+          "driverVersion      = 26.3.3",
+          "deviceType         = PHYSICAL_DEVICE_TYPE_CPU",
+          "deviceName         = llvmpipe (LLVM 21.1.8, 256 bits)",
+          "driverName         = llvmpipe",
+          "driverInfo         = Mesa 26.3.3 - PikaOS YellowBirb Mesa Stable (git-fdf425f624) (LLVM 21.1.8)",
+          "conformanceVersion = 1.3.1.1"
+        ]
+      },
+      "nvidia_smi": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      },
+      "sycl_ls": {
+        "available": false,
+        "status": "not installed",
+        "output": null
+      }
+    },
+    "python": "3.14.8"
+  },
+  "runs": [
+    {
+      "run_index": 1,
+      "warmup": true,
+      "prompt_tokens_per_second": 1711.3,
+      "generation_tokens_per_second": 57.47,
+      "latency_ms": 2145.1,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8197.8,
+      "vram_baseline_mib": 57.1,
+      "vram_increase_mib": 8140.7,
+      "load_duration_ms": 1416.41,
+      "prompt_eval_duration_ms": 728.68,
+      "eval_duration_ms": 957.04,
+      "total_duration_ms": 3110.4,
+      "wall_time_ms": 3121.46,
+      "prompt_eval_count": 1247,
+      "eval_count": 55,
+      "prompt_chars": 6206,
+      "ram_peak_used_mib": 11013.7,
+      "telemetry": {
+        "samples": 15,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5081.9,
+          "avg": 5303.5,
+          "max": 5420.2
+        },
+        "cpu_percent": {
+          "min": 0.0,
+          "avg": 50.9,
+          "max": 81.0
+        },
+        "cpu_temp_c": {
+          "min": 72.1,
+          "avg": 72.7,
+          "max": 73.4
+        },
+        "gpu_busy_percent": {
+          "min": 1.0,
+          "avg": 57.7,
+          "max": 100.0
+        },
+        "gtt_used_mib": {
+          "min": 537.7,
+          "avg": 542.8,
+          "max": 543.8
+        },
+        "mclk_mhz": {
+          "min": 96.0,
+          "avg": 942.1,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 23.6,
+          "max": 69.0
+        },
+        "power_w": {
+          "min": 13.0,
+          "avg": 125.3,
+          "max": 235.0
+        },
+        "ram_used_mib": {
+          "min": 10279.1,
+          "avg": 10599.7,
+          "max": 11013.7
+        },
+        "sclk_mhz": {
+          "min": 20.0,
+          "avg": 1792.3,
+          "max": 2785.0
+        },
+        "temp_edge_c": {
+          "min": 52.0,
+          "avg": 54.9,
+          "max": 58.0
+        },
+        "temp_junction_c": {
+          "min": 53.0,
+          "avg": 66.6,
+          "max": 86.0
+        },
+        "temp_mem_c": {
+          "min": 58.0,
+          "avg": 61.9,
+          "max": 68.0
+        },
+        "vram_used_mib": {
+          "min": 57.1,
+          "avg": 5902.3,
+          "max": 8197.8
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8038.0,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 1,
+      "warmup": false,
+      "prompt_tokens_per_second": 1776.5,
+      "generation_tokens_per_second": 57.55,
+      "latency_ms": 702.04,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8198.4,
+      "vram_baseline_mib": 8197.8,
+      "vram_increase_mib": 0.6,
+      "load_duration_ms": 0.66,
+      "prompt_eval_duration_ms": 701.38,
+      "eval_duration_ms": 955.71,
+      "total_duration_ms": 1708.22,
+      "wall_time_ms": 1715.05,
+      "prompt_eval_count": 1246,
+      "eval_count": 55,
+      "prompt_chars": 6199,
+      "ram_peak_used_mib": 11982.5,
+      "telemetry": {
+        "samples": 9,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 4860.4,
+          "avg": 5262.4,
+          "max": 5362.1
+        },
+        "cpu_percent": {
+          "min": 59.1,
+          "avg": 66.2,
+          "max": 72.5
+        },
+        "cpu_temp_c": {
+          "min": 73.4,
+          "avg": 74.3,
+          "max": 74.8
+        },
+        "gpu_busy_percent": {
+          "min": 1.0,
+          "avg": 73.6,
+          "max": 98.0
+        },
+        "gtt_used_mib": {
+          "min": 543.8,
+          "avg": 543.8,
+          "max": 543.8
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 35.2,
+          "max": 70.0
+        },
+        "power_w": {
+          "min": 40.0,
+          "avg": 173.7,
+          "max": 228.0
+        },
+        "ram_used_mib": {
+          "min": 11009.0,
+          "avg": 11651.8,
+          "max": 11982.5
+        },
+        "sclk_mhz": {
+          "min": 2.0,
+          "avg": 2116.4,
+          "max": 2784.0
+        },
+        "temp_edge_c": {
+          "min": 57.0,
+          "avg": 57.7,
+          "max": 58.0
+        },
+        "temp_junction_c": {
+          "min": 67.0,
+          "avg": 77.7,
+          "max": 84.0
+        },
+        "temp_mem_c": {
+          "min": 64.0,
+          "avg": 66.6,
+          "max": 69.0
+        },
+        "vram_used_mib": {
+          "min": 8197.4,
+          "avg": 8197.8,
+          "max": 8198.4
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8038.5,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 2,
+      "warmup": false,
+      "prompt_tokens_per_second": 1730.3,
+      "generation_tokens_per_second": 57.54,
+      "latency_ms": 720.48,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8198.9,
+      "vram_baseline_mib": 8198.4,
+      "vram_increase_mib": 0.5,
+      "load_duration_ms": 0.37,
+      "prompt_eval_duration_ms": 720.11,
+      "eval_duration_ms": 973.17,
+      "total_duration_ms": 1743.62,
+      "wall_time_ms": 1751.08,
+      "prompt_eval_count": 1246,
+      "eval_count": 56,
+      "prompt_chars": 6199,
+      "ram_peak_used_mib": 12933.2,
+      "telemetry": {
+        "samples": 9,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5079.2,
+          "avg": 5284.4,
+          "max": 5379.1
+        },
+        "cpu_percent": {
+          "min": 50.0,
+          "avg": 67.1,
+          "max": 84.0
+        },
+        "cpu_temp_c": {
+          "min": 74.5,
+          "avg": 75.1,
+          "max": 75.4
+        },
+        "gpu_busy_percent": {
+          "min": 0.0,
+          "avg": 74.2,
+          "max": 98.0
+        },
+        "gtt_used_mib": {
+          "min": 543.8,
+          "avg": 543.8,
+          "max": 543.8
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 34.8,
+          "max": 69.0
+        },
+        "power_w": {
+          "min": 42.0,
+          "avg": 175.8,
+          "max": 231.0
+        },
+        "ram_used_mib": {
+          "min": 11933.7,
+          "avg": 12609.0,
+          "max": 12933.2
+        },
+        "sclk_mhz": {
+          "min": 0.0,
+          "avg": 2137.1,
+          "max": 2786.0
+        },
+        "temp_edge_c": {
+          "min": 57.0,
+          "avg": 57.9,
+          "max": 58.0
+        },
+        "temp_junction_c": {
+          "min": 68.0,
+          "avg": 78.8,
+          "max": 85.0
+        },
+        "temp_mem_c": {
+          "min": 64.0,
+          "avg": 67.8,
+          "max": 70.0
+        },
+        "vram_used_mib": {
+          "min": 8198.0,
+          "avg": 8198.4,
+          "max": 8198.9
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 8039.1,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    },
+    {
+      "run_index": 3,
+      "warmup": false,
+      "prompt_tokens_per_second": 1795.04,
+      "generation_tokens_per_second": 57.88,
+      "latency_ms": 694.55,
+      "latency_kind": "time_to_first_token",
+      "vram_peak_mib": 8199.8,
+      "vram_baseline_mib": 8198.9,
+      "vram_increase_mib": 0.9,
+      "load_duration_ms": 0.42,
+      "prompt_eval_duration_ms": 694.13,
+      "eval_duration_ms": 967.57,
+      "total_duration_ms": 1710.55,
+      "wall_time_ms": 1716.27,
+      "prompt_eval_count": 1246,
+      "eval_count": 56,
+      "prompt_chars": 6199,
+      "ram_peak_used_mib": 13886.3,
+      "telemetry": {
+        "samples": 9,
+        "interval_s": 0.25,
+        "cpu_freq_mhz": {
+          "min": 5243.3,
+          "avg": 5325.3,
+          "max": 5378.4
+        },
+        "cpu_percent": {
+          "min": 59.1,
+          "avg": 67.2,
+          "max": 72.0
+        },
+        "cpu_temp_c": {
+          "min": 75.2,
+          "avg": 75.3,
+          "max": 75.4
+        },
+        "gpu_busy_percent": {
+          "min": 4.0,
+          "avg": 74.9,
+          "max": 99.0
+        },
+        "gtt_used_mib": {
+          "min": 543.8,
+          "avg": 543.8,
+          "max": 543.8
+        },
+        "mclk_mhz": {
+          "min": 1258.0,
+          "avg": 1258.0,
+          "max": 1258.0
+        },
+        "mem_busy_percent": {
+          "min": 0.0,
+          "avg": 35.6,
+          "max": 70.0
+        },
+        "power_w": {
+          "min": 43.0,
+          "avg": 175.1,
+          "max": 225.0
+        },
+        "ram_used_mib": {
+          "min": 12934.7,
+          "avg": 13573.6,
+          "max": 13886.3
+        },
+        "sclk_mhz": {
+          "min": 22.0,
+          "avg": 2118.2,
+          "max": 2794.0
+        },
+        "temp_edge_c": {
+          "min": 57.0,
+          "avg": 57.9,
+          "max": 58.0
+        },
+        "temp_junction_c": {
+          "min": 72.0,
+          "avg": 79.3,
+          "max": 85.0
+        },
+        "temp_mem_c": {
+          "min": 65.0,
+          "avg": 68.6,
+          "max": 71.0
+        },
+        "vram_used_mib": {
+          "min": 8198.8,
+          "avg": 8199.1,
+          "max": 8199.8
+        }
+      },
+      "exit_code": 0,
+      "error": null,
+      "gpu_clients_after": [
+        {
+          "process": "llama-server",
+          "owner": "other-local-server",
+          "vram_mib": 4.1,
+          "gtt_mib": 527.7
+        },
+        {
+          "process": "llama-server",
+          "owner": "ollama-system",
+          "vram_mib": 7.9,
+          "gtt_mib": 8.1
+        },
+        {
+          "process": "Xwayland",
+          "owner": "bin",
+          "vram_mib": 0.0,
+          "gtt_mib": 2.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "measured_runs_ok": 3,
+    "measured_runs_failed": 0,
+    "prompt_tokens_per_second_median": 1776.5,
+    "generation_tokens_per_second_median": 57.55,
+    "latency_ms_median": 702.04,
+    "vram_peak_mib_max": 8199.8,
+    "load_duration_ms_first_run": 1416.41,
+    "prompt_eval_duration_ms_median": 701.38,
+    "eval_duration_ms_median": 967.57,
+    "total_duration_ms_median": 1710.55,
+    "wall_time_ms_median": 1716.27,
+    "vram_increase_mib_first_run": 8140.7
+  },
+  "notes": "Review before publishing: remove personal paths, check that the backend really used the GPU (engine logs), and confirm model file and quantization.",
+  "gpu_after": {
+    "card": "card1",
+    "pci": "0000:03:00.0",
+    "vram_used_mib": 8199.8,
+    "gtt_used_mib": 543.8,
+    "runtime_status": "active",
+    "clients": [
+      {
+        "process": "llama-server",
+        "owner": "other-local-server",
+        "vram_mib": 4.1,
+        "gtt_mib": 527.7
+      },
+      {
+        "process": "llama-server",
+        "owner": "ollama-system",
+        "vram_mib": 7.9,
+        "gtt_mib": 8.1
+      },
+      {
+        "process": "Xwayland",
+        "owner": "bin",
+        "vram_mib": 0.0,
+        "gtt_mib": 2.0
+      }
+    ]
+  },
+  "model_variant_note": "Abliterated variant: local GGUF gemma-3-12b-it-abliterated.Q4_K_M, registered in Ollama as gemma3:12b-q4_K_M. Not the official google/gemma-3-12b-it."
+}

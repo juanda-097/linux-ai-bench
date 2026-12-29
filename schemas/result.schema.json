@@ -1,0 +1,383 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/linux-ai-bench/schemas/result.schema.json",
+  "title": "linux-ai-bench result",
+  "description": "One benchmark session: backend, model, parameters, system info and per-run metrics. Author: Juan David Jaramillo Ortiz. Data license: CC BY 4.0.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "is_example_placeholder",
+    "dry_run",
+    "created_at",
+    "backend",
+    "model",
+    "runs"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "description": "Result format version. 0.2.0 adds telemetry, timing breakdown, software and engine metadata."
+    },
+    "harness_version": {
+      "type": "string"
+    },
+    "is_example_placeholder": {
+      "type": "boolean",
+      "description": "true only for dummy example files. Never publish them as results."
+    },
+    "dry_run": {
+      "type": "boolean",
+      "description": "true if no model was loaded and metrics are null."
+    },
+    "created_at": {
+      "type": "string",
+      "description": "ISO 8601 UTC timestamp."
+    },
+    "author": {
+      "type": "string"
+    },
+    "backend": {
+      "enum": [
+        "ollama",
+        "llama-cpp-rocm",
+        "llama-cpp-vulkan",
+        "llama-cpp-sycl",
+        "llama-cpp-cuda"
+      ]
+    },
+    "llama_cpp_backend": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "rocm",
+        "vulkan",
+        "sycl",
+        "cuda",
+        null
+      ]
+    },
+    "model": {
+      "type": "string",
+      "description": "Ollama model name or GGUF file. Replace personal paths before publishing."
+    },
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "runs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "warmup_runs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "prompt_tokens": {
+          "type": "integer"
+        },
+        "gen_tokens": {
+          "type": "integer"
+        },
+        "gpu_layers": {
+          "type": "integer"
+        },
+        "vram_device": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "GPU whose VRAM is measured (PCI address or card name); null = sum of all GPUs."
+        },
+        "sample_interval_s": {
+          "type": "number"
+        },
+        "timeout_s": {
+          "type": "integer"
+        },
+        "prompt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ollama_options": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    },
+    "planned_command": {
+      "description": "Command list (llama.cpp) or HTTP request description (Ollama)."
+    },
+    "system": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Output of scripts/collect_sysinfo.py."
+    },
+    "runs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "run_index",
+          "warmup",
+          "error"
+        ],
+        "properties": {
+          "run_index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "warmup": {
+            "type": "boolean",
+            "description": "Warmup runs are excluded from the summary."
+          },
+          "prompt_tokens_per_second": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Prompt processing speed in tokens per second."
+          },
+          "generation_tokens_per_second": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Text generation speed in tokens per second."
+          },
+          "latency_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Latency in milliseconds; see latency_kind."
+          },
+          "latency_kind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "time_to_first_token",
+              "llama_bench_total_test_time",
+              null
+            ]
+          },
+          "vram_peak_mib": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Peak GPU memory in use during the run, MiB. Whole-GPU value: includes memory used by other processes. With --vram-device only that GPU is read."
+          },
+          "ram_peak_used_mib": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Peak system RAM in use during the run, MiB."
+          },
+          "exit_code": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Process exit code, or HTTP status for Ollama."
+          },
+          "error": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Error message, or null if the run succeeded."
+          },
+          "vram_baseline_mib": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "VRAM in use just before the run started, MiB."
+          },
+          "vram_increase_mib": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "vram_peak_mib minus vram_baseline_mib, MiB."
+          },
+          "load_duration_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Model load time reported by Ollama, ms (near 0 when already loaded)."
+          },
+          "prompt_eval_duration_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Prompt processing time reported by Ollama, ms."
+          },
+          "eval_duration_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Generation time reported by Ollama, ms."
+          },
+          "total_duration_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Total time reported by Ollama, ms."
+          },
+          "wall_time_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Wall-clock time of the request or command measured by the harness, ms."
+          },
+          "prompt_eval_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Prompt tokens processed."
+          },
+          "eval_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Tokens generated."
+          },
+          "telemetry": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "min/avg/max over the run's samples: GPU busy %, VRAM, GTT, RAM, CPU %, GPU and CPU temperatures, GPU power, GPU and CPU clocks. Raw samples are in raw_samples_file."
+          },
+          "gpu_clients_after": {
+            "type": "array",
+            "description": "Per-process VRAM and GTT use on the measured GPU after the run (process name only).",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "measured_runs_ok": {
+          "type": "integer"
+        },
+        "measured_runs_failed": {
+          "type": "integer"
+        },
+        "prompt_tokens_per_second_median": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Median prompt speed over successful measured runs."
+        },
+        "generation_tokens_per_second_median": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Median generation speed over successful measured runs."
+        },
+        "latency_ms_median": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Median latency over successful measured runs."
+        },
+        "vram_peak_mib_max": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Highest VRAM peak among successful measured runs."
+        },
+        "load_duration_ms_first_run": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "prompt_eval_duration_ms_median": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "eval_duration_ms_median": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "total_duration_ms_median": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "wall_time_ms_median": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "vram_increase_mib_first_run": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "software": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Kernel, Python, Mesa, ROCm and amdgpu driver versions."
+    },
+    "engine": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Engine and model metadata: Ollama version, model format, family, parameter count, quantization, training context length, loaded-model placement (size vs size in VRAM), loaded GPU backend libraries, and a path-redacted engine log summary."
+    },
+    "raw_samples_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "File name of the sidecar JSON with the raw telemetry samples of every run (same folder)."
+    }
+  }
+}

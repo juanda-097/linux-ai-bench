@@ -1,0 +1,108 @@
+{
+  "name": "ronda3-extra-rx9070",
+  "models_dir": "${LINUX_AI_BENCH_MODELS}",
+  "servers": {
+    "rocm": {
+      "port": 11434,
+      "env": {
+        "OLLAMA_VULKAN": "false",
+        "ROCR_VISIBLE_DEVICES": "0",
+        "HIP_VISIBLE_DEVICES": "0"
+      }
+    },
+    "vulkan": {
+      "port": 11441,
+      "env": {
+        "OLLAMA_VULKAN": "true",
+        "ROCR_VISIBLE_DEVICES": "-1",
+        "GGML_VK_VISIBLE_DEVICES": "1"
+      }
+    }
+  },
+  "tests": [
+    {
+      "id": "01-gemma4-26b-a4b-qat-rocm-short",
+      "server": "rocm",
+      "model": "gemma4:26b-a4b-it-qat",
+      "prompt": "short",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "02-gemma4-26b-a4b-qat-rocm-long",
+      "server": "rocm",
+      "model": "gemma4:26b-a4b-it-qat",
+      "prompt": "long",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "03-gemma4-26b-a4b-qat-vulkan-short",
+      "server": "vulkan",
+      "model": "gemma4:26b-a4b-it-qat",
+      "prompt": "short",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "04-gemma4-26b-a4b-qat-vulkan-long",
+      "server": "vulkan",
+      "model": "gemma4:26b-a4b-it-qat",
+      "prompt": "long",
+      "num_ctx": 4096,
+      "save_response": 300,
+      "think": "off"
+    },
+    {
+      "id": "05-olmo3-7b-rocm-ctx4k",
+      "server": "rocm",
+      "model": "olmo-3:7b-instruct",
+      "prompt": "ctx4k",
+      "num_ctx": 8192,
+      "save_response": 300
+    },
+    {
+      "id": "06-olmo3-7b-rocm-ctx16k",
+      "server": "rocm",
+      "model": "olmo-3:7b-instruct",
+      "prompt": "ctx16k",
+      "num_ctx": 20480,
+      "save_response": 300
+    },
+    {
+      "id": "07-olmo3-7b-rocm-ctx32k",
+      "server": "rocm",
+      "model": "olmo-3:7b-instruct",
+      "prompt": "ctx32k",
+      "num_ctx": 36864,
+      "save_response": 300
+    },
+    {
+      "id": "08-olmo3-7b-vulkan-ctx4k",
+      "server": "vulkan",
+      "model": "olmo-3:7b-instruct",
+      "prompt": "ctx4k",
+      "num_ctx": 8192,
+      "save_response": 300
+    },
+    {
+      "id": "09-olmo3-7b-vulkan-ctx16k",
+      "server": "vulkan",
+      "model": "olmo-3:7b-instruct",
+      "prompt": "ctx16k",
+      "num_ctx": 20480,
+      "save_response": 300
+    },
+    {
+      "id": "10-olmo3-7b-vulkan-ctx32k",
+      "server": "vulkan",
+      "model": "olmo-3:7b-instruct",
+      "prompt": "ctx32k",
+      "num_ctx": 36864,
+      "save_response": 300
+    }
+  ]
+}
