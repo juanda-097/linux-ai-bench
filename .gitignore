@@ -11,6 +11,7 @@ results/*
 !results/ronda2/
 !results/ronda3/
 !results/ronda4/
+!results/amafloat-2026-12-29/
 *.log
 results/**/invalid/
 

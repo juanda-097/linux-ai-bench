@@ -801,6 +801,18 @@
       }
     }
   },
+  "additional_tests": {
+    "amafloat-2026-12-29": {
+      "date": "2026-12-29",
+      "file": "results/amafloat-2026-12-29/summary.json",
+      "human_readable": [
+        "results/amafloat-2026-12-29/SUMMARY.md",
+        "results/amafloat-2026-12-29/RESUMEN.es.md"
+      ],
+      "upstream_report": "https://github.com/AmaLS367/AmaFloat/issues/48",
+      "backend": "vulkan"
+    }
+  },
   "upstream_issues_checked": [
     {
       "url": "https://github.com/ggml-org/llama.cpp/issues/26663",

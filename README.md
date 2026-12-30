@@ -43,6 +43,10 @@ Vulkan generated faster than ROCm in every comparison. The Gemma 3 12B is the ab
 
 Upstream issues checked on this GPU: llama.cpp [#26663](https://github.com/ggml-org/llama.cpp/issues/26663), llama.cpp [#33246](https://github.com/ggml-org/llama.cpp/issues/33246) and Ollama [#17895](https://github.com/ollama/ollama/issues/17895). None reproduced on the RX 9070; see [round 3](results/ronda3/SUMMARY.md).
 
+### Additional test: lossless weight compression
+
+[AmaFloat 0.3.0 on Vulkan](results/amafloat-2026-12-29/SUMMARY.md) reduced VRAM reported by the engine by 26-28% versus BF16. Qwen3-8B with BF16 nearly filled the card and read a 400-token prompt at 41.8 tok/s; compressed, it read it at 430.7 tok/s. Separate test with its own method (means); see [AmaFloat #48](https://github.com/AmaLS367/AmaFloat/issues/48).
+
 ## What it measures
 
 | Metric | Meaning |
@@ -113,7 +117,8 @@ linux-ai-bench/
 ├── results/
 │   ├── EXAMPLE_placeholder.json
 │   ├── summary.json     # machine-readable overview of rounds 2-4
-│   └── ronda2/ ronda3/ ronda4/
+│   ├── ronda2/ ronda3/ ronda4/
+│   └── amafloat-2026-12-29/   # additional standalone test
 └── docs/PRIVACY_AUDIT_PROTOCOL.md
 ```
 

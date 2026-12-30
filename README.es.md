@@ -43,6 +43,10 @@ Vulkan generó más rápido que ROCm en todas las comparaciones. El Gemma 3 12B 
 
 Issues externos revisados en esta GPU: llama.cpp [#26663](https://github.com/ggml-org/llama.cpp/issues/26663), llama.cpp [#33246](https://github.com/ggml-org/llama.cpp/issues/33246) y Ollama [#17895](https://github.com/ollama/ollama/issues/17895). Ninguno se reprodujo en la RX 9070; ver [ronda 3](results/ronda3/RESUMEN.es.md).
 
+### Prueba adicional: compresión de pesos sin pérdida
+
+[AmaFloat 0.3.0 con Vulkan](results/amafloat-2026-12-29/RESUMEN.es.md) redujo entre un 26 % y un 28 % la VRAM que informa el motor, frente a BF16. Qwen3-8B en BF16 casi llenó la tarjeta y leyó un prompt de 400 tokens a 41,8 tok/s; comprimido, lo leyó a 430,7 tok/s. Prueba aparte con su propio método (promedios); ver [AmaFloat #48](https://github.com/AmaLS367/AmaFloat/issues/48).
+
 ## Qué mide
 
 Velocidad de prompt y de generación (tokens/s), latencia, picos de VRAM y RAM, telemetría (potencia, temperaturas, relojes, uso de GPU, GTT) y energía (julios por 1000 tokens generados, `scripts/energy_report.py`).

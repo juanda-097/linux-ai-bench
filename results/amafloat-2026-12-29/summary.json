@@ -1,0 +1,280 @@
+{
+  "test": "amafloat-2026-12-29",
+  "date": "2026-12-29",
+  "timezone": "America/Bogota (UTC-5)",
+  "workload": "Lossless compression of BF16 language model weights",
+  "backend": "vulkan",
+  "upstream_report": "https://github.com/AmaLS367/AmaFloat/issues/48",
+  "license": "CC-BY-4.0",
+  "hardware": {
+    "gpu": "AMD Radeon RX 9070 16 GB (gfx1201, RDNA4)",
+    "gpu_memory_mib": 16304,
+    "cpu": "AMD Ryzen 5 9600X",
+    "ram_gb": 48,
+    "os": "PikaOS 4, Linux kernel 7.4.0-pikaos",
+    "mesa": "26.3.3 (RADV)"
+  },
+  "software": {
+    "amafloat": "0.3.0 (PyPI)",
+    "vulkan_loader": "1.4.357",
+    "python": "3.14.8",
+    "glibc": "2.44"
+  },
+  "method": {
+    "description": "Both variants used the same AmaFloat Vulkan engine: original BF16 safetensors versus compressed .amaf weights (--hz). Three runs per variant, each in a fresh process, alternating order. Values are means, unlike the medians in rounds 2-4.",
+    "measured_runs_per_variant": 3,
+    "statistic": "mean",
+    "decoding": "greedy",
+    "batch_size": 1,
+    "context_length": 4096,
+    "device_index": 1,
+    "device_note": "Index 1 was the RX 9070 on this test run. Without --device, AmaFloat also selected the RX 9070 automatically.",
+    "offload": false,
+    "long_prompt_file": "results/amafloat-2026-12-29/prompt.txt",
+    "comparability": "Do not compare these speeds directly with rounds 2-4, which used Ollama or llama.cpp and mostly quantized models."
+  },
+  "models": [
+    {
+      "id": "qwen3-4b-instruct-2507",
+      "bf16_model": {
+        "repo": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+      },
+      "amafloat_model": {
+        "repo": "AmaLS367/Qwen3-4B-Instruct-2507-AmaFloat",
+        "revision": "11253107c83eb4fbc3d103b108c440fd50a4a7ff"
+      },
+      "weights": {
+        "total_tensors": 398,
+        "bit_identical_tensors": 398,
+        "bf16_disk_gb": 8.045,
+        "amafloat_disk_gb": 5.435,
+        "compressed_percent_of_original": 67.55,
+        "amafloat_check": "all checksums correct"
+      },
+      "tests": [
+        {
+          "prompt_tokens": 400,
+          "decoded_tokens": 255,
+          "bf16": {
+            "prefill_tok_s": 985.7,
+            "decode_tok_s": 67.87,
+            "amafloat_vram_mib": 8310,
+            "sysfs_whole_gpu_vram_peak_mib": 8368,
+            "load_seconds": 2.97,
+            "individual_runs": {
+              "prefill_tok_s": [
+                984.4,
+                984.6,
+                988.2
+              ],
+              "decode_tok_s": [
+                67.89,
+                67.9,
+                67.81
+              ]
+            }
+          },
+          "amafloat": {
+            "prefill_tok_s": 799.9,
+            "decode_tok_s": 70.21,
+            "amafloat_vram_mib": 6120,
+            "sysfs_whole_gpu_vram_peak_mib": 6179,
+            "load_seconds": 6.93,
+            "individual_runs": {
+              "prefill_tok_s": [
+                802.0,
+                799.3,
+                798.4
+              ],
+              "decode_tok_s": [
+                70.34,
+                70.23,
+                70.07
+              ]
+            }
+          }
+        },
+        {
+          "prompt_tokens": 5,
+          "decoded_tokens": 399,
+          "bf16": {
+            "prefill_tok_s": 116.4,
+            "decode_tok_s": 69.2,
+            "individual_runs": {
+              "prefill_tok_s": [
+                116.4,
+                116.5,
+                116.2
+              ],
+              "decode_tok_s": [
+                69.23,
+                69.2,
+                69.18
+              ]
+            }
+          },
+          "amafloat": {
+            "prefill_tok_s": 78.8,
+            "decode_tok_s": 71.25,
+            "individual_runs": {
+              "prefill_tok_s": [
+                78.9,
+                78.7,
+                78.8
+              ],
+              "decode_tok_s": [
+                71.33,
+                71.27,
+                71.15
+              ]
+            }
+          }
+        }
+      ],
+      "correctness": {
+        "default_logits_identical": true,
+        "default_generated_text_identical": true,
+        "max_logit_difference": 0.0,
+        "trace_32_tokens_identical": true
+      },
+      "additional_default_prompt_tests": {
+        "AMAF_VK_U64=0": {
+          "decode_tok_s_runs": [
+            68.1,
+            68.03
+          ]
+        },
+        "AMAF_VK_U64=1 (default)": {
+          "decode_tok_s_runs": [
+            71.16,
+            71.17
+          ]
+        },
+        "kv_compression": {
+          "option": "--kvz",
+          "decode_tok_s_runs": [
+            68.69,
+            68.66
+          ],
+          "amafloat_vram_mib": 5968,
+          "without_kv_compression_vram_mib": 6075,
+          "logits_identical": true
+        },
+        "amafloat_benchmark": {
+          "tok_s_runs": [
+            72.01,
+            72.01
+          ]
+        }
+      },
+      "commands": {
+        "bf16": "amafloat-run --backend vulkan --model models/Qwen3-4B-Instruct-2507 --device 1 --ctx 4096 --chat --prompt \"$(cat results/amafloat-2026-12-29/prompt.txt)\" --max-tokens 256 --ignore-eos --dump-logits logits-bf16.f32",
+        "amafloat": "amafloat-run --backend vulkan --model models/Qwen3-4B-Instruct-2507-AmaFloat --weights models/Qwen3-4B-Instruct-2507-AmaFloat --hz --device 1 --ctx 4096 --chat --prompt \"$(cat results/amafloat-2026-12-29/prompt.txt)\" --max-tokens 256 --ignore-eos --dump-logits logits-hz.f32",
+        "bf16_default_prompt": "amafloat-run --backend vulkan --model models/Qwen3-4B-Instruct-2507 --device 1 --ctx 4096 --max-tokens 400 --ignore-eos",
+        "amafloat_default_prompt": "amafloat-run --backend vulkan --model models/Qwen3-4B-Instruct-2507-AmaFloat --weights models/Qwen3-4B-Instruct-2507-AmaFloat --hz --device 1 --ctx 4096 --max-tokens 400 --ignore-eos"
+      }
+    },
+    {
+      "id": "qwen3-8b",
+      "bf16_model": {
+        "repo": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+      },
+      "amafloat_model": {
+        "repo": "AmaLS367/Qwen3-8B-AmaFloat",
+        "revision": "deadc8063b9ff51bf2dab3ffe80029d9d638eead"
+      },
+      "weights": {
+        "total_tensors": 399,
+        "bit_identical_tensors": 399,
+        "bf16_disk_gb": 16.382,
+        "amafloat_disk_gb": 11.087,
+        "compressed_percent_of_original": 67.68,
+        "compressed_format": ".amaf v2, no internal checksums",
+        "amafloat_check": "passed"
+      },
+      "tests": [
+        {
+          "prompt_tokens": 400,
+          "decoded_tokens": 255,
+          "bf16": {
+            "prefill_tok_s": 41.8,
+            "decode_tok_s": 37.41,
+            "amafloat_vram_mib": 16212,
+            "sysfs_whole_gpu_vram_peak_mib": 16269,
+            "load_seconds": 5.54,
+            "batched_prefill": false,
+            "individual_runs": {
+              "prefill_tok_s": [
+                41.8,
+                41.8,
+                41.8
+              ],
+              "decode_tok_s": [
+                37.4,
+                37.41,
+                37.41
+              ]
+            }
+          },
+          "amafloat": {
+            "prefill_tok_s": 430.7,
+            "decode_tok_s": 38.93,
+            "amafloat_vram_mib": 11751,
+            "sysfs_whole_gpu_vram_peak_mib": 11809,
+            "load_seconds": 12.88,
+            "batched_prefill": true,
+            "individual_runs": {
+              "prefill_tok_s": [
+                430.7,
+                430.9,
+                430.4
+              ],
+              "decode_tok_s": [
+                38.95,
+                38.94,
+                38.9
+              ]
+            }
+          }
+        }
+      ],
+      "notes": "All BF16 runs completed without --offload, but nearly filled VRAM. AmaFloat disabled batched prefill for BF16 and processed prompts token by token. Compressed weights kept batched prefill enabled and left about 4.4 GiB free.",
+      "correctness": {
+        "default_logits_identical": false,
+        "default_generated_text_identical": false,
+        "max_logit_difference": 0.4062,
+        "mean_logit_difference": 0.07824,
+        "first_token_identical": true,
+        "trace_32_tokens_identical": false,
+        "AMAF_VK_PREFILL=0": {
+          "runs": 1,
+          "logits_identical": true,
+          "generated_text_identical": true,
+          "trace_32_tokens_identical": true,
+          "prefill_tok_s": 42.9,
+          "decode_tok_s": 38.86
+        },
+        "interpretation": "The difference came from the prefill path, not from the compressed weights."
+      },
+      "commands": {
+        "bf16": "amafloat-run --backend vulkan --model models/Qwen3-8B --device 1 --ctx 4096 --chat --prompt \"$(cat results/amafloat-2026-12-29/prompt.txt)\" --max-tokens 256 --ignore-eos --dump-logits logits-bf16.f32",
+        "amafloat": "amafloat-run --backend vulkan --model models/Qwen3-8B-AmaFloat --weights models/Qwen3-8B-AmaFloat --hz --device 1 --ctx 4096 --chat --prompt \"$(cat results/amafloat-2026-12-29/prompt.txt)\" --max-tokens 256 --ignore-eos --dump-logits logits-hz.f32",
+        "amafloat_serial_prefill": "AMAF_VK_PREFILL=0 amafloat-run --backend vulkan --model models/Qwen3-8B-AmaFloat --weights models/Qwen3-8B-AmaFloat --hz --device 1 --ctx 4096 --chat --prompt \"$(cat results/amafloat-2026-12-29/prompt.txt)\" --max-tokens 256 --ignore-eos --dump-logits logits-hz.f32"
+      }
+    }
+  ],
+  "verification_command_example": "amafloat verify models/Qwen3-8B/model-00001-of-00005.safetensors models/Qwen3-8B-AmaFloat/model-00001-of-00005.amaf",
+  "limitations": [
+    "The 8B comparison mixes the effect of compression with the different prefill paths chosen by default.",
+    "Both 8B variants used some shared GTT memory; that metric alone does not show how much, if any, spilled from VRAM.",
+    "This Mesa build printed 'radv is not a conformant Vulkan implementation, testing use only', also with vulkaninfo.",
+    "MoE models with offloading were not tested."
+  ],
+  "recorded_runs": {
+    "total": 49,
+    "exit_code_zero": 49
+  },
+  "ai_assistance": "Made with help from Grok Bot."
+}
