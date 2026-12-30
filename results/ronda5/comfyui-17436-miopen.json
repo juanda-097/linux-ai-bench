@@ -1,0 +1,465 @@
+{
+  "issue": "Comfy-Org/ComfyUI#17436",
+  "method": "Each setting in its own fresh server; 1 warm-up prompt (seed 42), then 3 timed prompts with seeds 43, 44, 45. Time = client wall time and server 'Prompt executed'.",
+  "models": {
+    "sdxl": "sd_xl_base_1.0.safetensors, 1024x1024, 25 steps, cfg 7, euler/normal",
+    "zimage": "z_image_turbo_bf16 + qwen_3_4b + ae, 1024x1024, 8 steps, cfg 1, res_multistep/simple, shift 3"
+  },
+  "flags": [
+    "--fp32-vae"
+  ],
+  "results": [
+    {
+      "model": "sdxl",
+      "setting": "miopen_off",
+      "env": {
+        "HIP_VISIBLE_DEVICES": "0",
+        "MIOPEN_FIND_MODE": null,
+        "COMFYUI_ENABLE_MIOPEN": null
+      },
+      "runs": [
+        {
+          "seconds": 21.644,
+          "error": null,
+          "iterations_per_second": 3.03,
+          "prompt_executed_s": 21.41,
+          "log_warnings": [],
+          "image": {
+            "mean": 106.9,
+            "std": 59.11,
+            "black_fraction": 0.0,
+            "sha256_pixels": "25cc880d52aa650a",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 289.9,
+          "vram_peak_mib": 16279.8,
+          "power_w_avg": 124.6,
+          "warmup": true,
+          "seed": 42
+        },
+        {
+          "seconds": 13.833,
+          "error": null,
+          "iterations_per_second": 4.26,
+          "prompt_executed_s": 13.59,
+          "log_warnings": [],
+          "image": {
+            "mean": 89.55,
+            "std": 50.12,
+            "black_fraction": 0.0,
+            "sha256_pixels": "1df23a3df8385de7",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 983.8,
+          "vram_peak_mib": 16279.9,
+          "power_w_avg": 173.6,
+          "warmup": false,
+          "seed": 43
+        },
+        {
+          "seconds": 12.898,
+          "error": null,
+          "iterations_per_second": 4.26,
+          "prompt_executed_s": 12.66,
+          "log_warnings": [],
+          "image": {
+            "mean": 106.78,
+            "std": 54.5,
+            "black_fraction": 0.0,
+            "sha256_pixels": "9d6b98057eee63cc",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 983.9,
+          "vram_peak_mib": 16280.6,
+          "power_w_avg": 190.2,
+          "warmup": false,
+          "seed": 44
+        },
+        {
+          "seconds": 12.307,
+          "error": null,
+          "iterations_per_second": 4.22,
+          "prompt_executed_s": 12.07,
+          "log_warnings": [],
+          "image": {
+            "mean": 111.01,
+            "std": 58.42,
+            "black_fraction": 0.0,
+            "sha256_pixels": "d1ba17b03d93e673",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 984.6,
+          "vram_peak_mib": 16280.6,
+          "power_w_avg": 193.8,
+          "warmup": false,
+          "seed": 45
+        }
+      ],
+      "cudnn_disabled_line_present": true,
+      "summary": {
+        "timed_ok": 3,
+        "seconds_median": 12.898,
+        "prompt_executed_s_median": 12.66,
+        "iterations_per_second_median": 4.26,
+        "warmup_seconds": 21.644,
+        "vram_peak_mib_max": 16280.6
+      }
+    },
+    {
+      "model": "sdxl",
+      "setting": "miopen_on",
+      "env": {
+        "HIP_VISIBLE_DEVICES": "0",
+        "MIOPEN_FIND_MODE": null,
+        "COMFYUI_ENABLE_MIOPEN": "1"
+      },
+      "runs": [
+        {
+          "seconds": 15.596,
+          "error": null,
+          "iterations_per_second": 3.24,
+          "prompt_executed_s": 15.36,
+          "log_warnings": [],
+          "image": {
+            "mean": 106.94,
+            "std": 59.08,
+            "black_fraction": 0.0,
+            "sha256_pixels": "4aaa0b337d5a6009",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 286.2,
+          "vram_peak_mib": 7950.2,
+          "power_w_avg": 110.9,
+          "warmup": true,
+          "seed": 42
+        },
+        {
+          "seconds": 7.929,
+          "error": null,
+          "iterations_per_second": 4.41,
+          "prompt_executed_s": 7.89,
+          "log_warnings": [],
+          "image": {
+            "mean": 89.57,
+            "std": 50.14,
+            "black_fraction": 0.0,
+            "sha256_pixels": "09142f15e15c8853",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 1121.1,
+          "vram_peak_mib": 6742.5,
+          "power_w_avg": 177.2,
+          "warmup": false,
+          "seed": 43
+        },
+        {
+          "seconds": 8.165,
+          "error": null,
+          "iterations_per_second": 4.47,
+          "prompt_executed_s": 7.93,
+          "log_warnings": [],
+          "image": {
+            "mean": 106.74,
+            "std": 54.52,
+            "black_fraction": 0.0,
+            "sha256_pixels": "d0cf7039d16cc96f",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 5188.6,
+          "vram_peak_mib": 6776.6,
+          "power_w_avg": 174.2,
+          "warmup": false,
+          "seed": 44
+        },
+        {
+          "seconds": 7.582,
+          "error": null,
+          "iterations_per_second": 4.46,
+          "prompt_executed_s": 7.5,
+          "log_warnings": [],
+          "image": {
+            "mean": 111.02,
+            "std": 58.44,
+            "black_fraction": 0.0,
+            "sha256_pixels": "0d97c64a4bb9a7d2",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 1157.0,
+          "vram_peak_mib": 6776.8,
+          "power_w_avg": 183.4,
+          "warmup": false,
+          "seed": 45
+        }
+      ],
+      "cudnn_disabled_line_present": false,
+      "summary": {
+        "timed_ok": 3,
+        "seconds_median": 7.929,
+        "prompt_executed_s_median": 7.89,
+        "iterations_per_second_median": 4.46,
+        "warmup_seconds": 15.596,
+        "vram_peak_mib_max": 7950.2
+      }
+    },
+    {
+      "model": "zimage",
+      "setting": "miopen_off",
+      "env": {
+        "HIP_VISIBLE_DEVICES": "0",
+        "MIOPEN_FIND_MODE": null,
+        "COMFYUI_ENABLE_MIOPEN": null
+      },
+      "runs": [
+        {
+          "seconds": 69.611,
+          "error": null,
+          "iterations_per_second": 1.16,
+          "prompt_executed_s": 69.3,
+          "log_warnings": [
+            "\u001b[1m\u001b[33m[WARNING]\u001b[0m Warning: Ran out of memory when regular VAE decoding, retrying with tiled VAE decoding."
+          ],
+          "image": {
+            "mean": 99.14,
+            "std": 71.86,
+            "black_fraction": 0.0055,
+            "sha256_pixels": "390f3d2166e10fb9",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 286.2,
+          "vram_peak_mib": 13408.3,
+          "power_w_avg": 120.0,
+          "warmup": true,
+          "seed": 42
+        },
+        {
+          "seconds": 48.516,
+          "error": null,
+          "iterations_per_second": 1.36,
+          "prompt_executed_s": 48.23,
+          "log_warnings": [],
+          "image": {
+            "mean": 101.32,
+            "std": 76.88,
+            "black_fraction": 0.0034,
+            "sha256_pixels": "4d9d98b6f85c6a6a",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 1045.1,
+          "vram_peak_mib": 16291.5,
+          "power_w_avg": 64.7,
+          "warmup": false,
+          "seed": 43
+        },
+        {
+          "seconds": 52.398,
+          "error": null,
+          "iterations_per_second": 1.37,
+          "prompt_executed_s": 52.17,
+          "log_warnings": [],
+          "image": {
+            "mean": 84.06,
+            "std": 67.77,
+            "black_fraction": 0.0044,
+            "sha256_pixels": "626b2c784720f653",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 879.5,
+          "vram_peak_mib": 16177.0,
+          "power_w_avg": 61.1,
+          "warmup": false,
+          "seed": 44
+        },
+        {
+          "seconds": 67.132,
+          "error": null,
+          "iterations_per_second": 1.37,
+          "prompt_executed_s": 66.9,
+          "log_warnings": [],
+          "image": {
+            "mean": 108.64,
+            "std": 71.31,
+            "black_fraction": 0.0015,
+            "sha256_pixels": "7591ad0f766a61c7",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 881.0,
+          "vram_peak_mib": 16177.5,
+          "power_w_avg": 50.9,
+          "warmup": false,
+          "seed": 45
+        }
+      ],
+      "cudnn_disabled_line_present": true,
+      "summary": {
+        "timed_ok": 3,
+        "seconds_median": 52.398,
+        "prompt_executed_s_median": 52.17,
+        "iterations_per_second_median": 1.37,
+        "warmup_seconds": 69.611,
+        "vram_peak_mib_max": 16291.5
+      }
+    },
+    {
+      "model": "zimage",
+      "setting": "miopen_on",
+      "env": {
+        "HIP_VISIBLE_DEVICES": "0",
+        "MIOPEN_FIND_MODE": null,
+        "COMFYUI_ENABLE_MIOPEN": "1"
+      },
+      "runs": [
+        {
+          "seconds": 45.892,
+          "error": null,
+          "iterations_per_second": 1.17,
+          "prompt_executed_s": 45.56,
+          "log_warnings": [],
+          "image": {
+            "mean": 99.75,
+            "std": 71.99,
+            "black_fraction": 0.0061,
+            "sha256_pixels": "28c2f753bc382306",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 286.2,
+          "vram_peak_mib": 13408.1,
+          "power_w_avg": 50.9,
+          "warmup": true,
+          "seed": 42
+        },
+        {
+          "seconds": 17.518,
+          "error": null,
+          "iterations_per_second": 1.37,
+          "prompt_executed_s": 17.28,
+          "log_warnings": [],
+          "image": {
+            "mean": 101.32,
+            "std": 76.88,
+            "black_fraction": 0.0034,
+            "sha256_pixels": "f4dcee49be29e2d0",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 1155.6,
+          "vram_peak_mib": 13981.8,
+          "power_w_avg": 101.3,
+          "warmup": false,
+          "seed": 43
+        },
+        {
+          "seconds": 37.325,
+          "error": null,
+          "iterations_per_second": 1.37,
+          "prompt_executed_s": 37.09,
+          "log_warnings": [],
+          "image": {
+            "mean": 84.06,
+            "std": 67.77,
+            "black_fraction": 0.0044,
+            "sha256_pixels": "3c2bab5dee1e3dba",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 1180.0,
+          "vram_peak_mib": 14004.7,
+          "power_w_avg": 55.8,
+          "warmup": false,
+          "seed": 44
+        },
+        {
+          "seconds": 59.184,
+          "error": null,
+          "iterations_per_second": 1.37,
+          "prompt_executed_s": 58.95,
+          "log_warnings": [],
+          "image": {
+            "mean": 108.64,
+            "std": 71.31,
+            "black_fraction": 0.0015,
+            "sha256_pixels": "0f5a6d7bc1e8f71b",
+            "size": [
+              1024,
+              1024,
+              3
+            ]
+          },
+          "vram_baseline_mib": 1192.7,
+          "vram_peak_mib": 14016.8,
+          "power_w_avg": 40.9,
+          "warmup": false,
+          "seed": 45
+        }
+      ],
+      "cudnn_disabled_line_present": false,
+      "summary": {
+        "timed_ok": 3,
+        "seconds_median": 37.325,
+        "prompt_executed_s_median": 37.09,
+        "iterations_per_second_median": 1.37,
+        "warmup_seconds": 45.892,
+        "vram_peak_mib_max": 14016.8
+      }
+    }
+  ],
+  "comfyui_version": "0.46.3",
+  "pytorch_version": "2.14.1+rocm7.2"
+}

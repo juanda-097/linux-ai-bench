@@ -1,0 +1,130 @@
+{
+  "round": "ronda5",
+  "date": "2026-12-29",
+  "author": "Juan David",
+  "ai_assistance": "Prepared with help from Grok Bot.",
+  "hardware": {
+    "gpu": "AMD Radeon RX 9070 16 GB (gfx1201, RDNA4)",
+    "cpu": "AMD Ryzen 5 9600X",
+    "ram_gb": 48,
+    "os": "PikaOS 4, kernel 7.4.0-pikaos",
+    "mesa": "26.3.3 (RADV)"
+  },
+  "software": {
+    "comfyui": "0.46.3",
+    "torch": "2.14.1+rocm7.2",
+    "ollama": "0.40.18",
+    "llama_cpp": "b13269 (copy outside other installs)"
+  },
+  "other_gpu_process": {
+    "label": "other-local-server (idle)",
+    "resident_vram_mib": 4266,
+    "purgeable_vram_mib": 4263,
+    "compute_engine_time_changed_during_tests": false,
+    "note": "Idle; tests ran without waiting. No run had to be retried because of it."
+  },
+  "tests": {
+    "comfyui_15914": {
+      "issue": "Comfy-Org/ComfyUI#15914",
+      "reproduced": false,
+      "setup": "Z-Image Turbo bf16 split files, 1024x1024, 8 steps, cfg 1.0, res_multistep/simple, seed 42, identical prompt; --cache-none so warm runs really recompute; default bf16 VAE and MIOpen off",
+      "default_bf16_vae": {
+        "cold_s": 17.03,
+        "warm_s": [
+          11.23,
+          10.38,
+          10.58
+        ],
+        "all_outputs_identical_pixel_hash": true,
+        "blank_or_black": false,
+        "pixel_std": 72.11
+      },
+      "fp32_vae": {
+        "cold_s": 39.45,
+        "warm_s": [
+          38.13,
+          38.22,
+          38.34
+        ],
+        "all_outputs_identical_pixel_hash": true,
+        "blank_or_black": false,
+        "tiled_vae_fallback": true
+      },
+      "note": "With default caching, identical warm reruns returned the cached image in ~0.2 s without recomputing."
+    },
+    "comfyui_17436": {
+      "issue": "Comfy-Org/ComfyUI#17436",
+      "flags": "--fp32-vae for all runs",
+      "sdxl": {
+        "miopen_off": {
+          "prompt_s_median": 12.66,
+          "it_s": 4.26,
+          "vram_peak_mib": 16281
+        },
+        "miopen_on": {
+          "prompt_s_median": 7.89,
+          "it_s": 4.46,
+          "vram_peak_mib": 7950
+        },
+        "speedup_on_vs_off": 1.6
+      },
+      "zimage": {
+        "miopen_off": {
+          "prompt_s_median": 52.17,
+          "prompt_s_timed": [
+            48.23,
+            52.17,
+            66.9
+          ],
+          "it_s": 1.37,
+          "vram_peak_mib": 16292
+        },
+        "miopen_on": {
+          "prompt_s_median": 37.09,
+          "prompt_s_timed": [
+            17.28,
+            37.09,
+            58.95
+          ],
+          "it_s": 1.37,
+          "vram_peak_mib": 14017
+        },
+        "speedup_on_vs_off": 1.41,
+        "note": "Z-Image times vary a lot between timed runs although sampling it/s is constant; medians only."
+      },
+      "invalid_run": "A first attempt overlapped with a second copy of the test on the same port; discarded and rerun."
+    },
+    "ollama_16261": {
+      "issue": "ollama/ollama#16261",
+      "reproduced": false,
+      "model": "gemma4:26b Q4_K_M, num_ctx 2048, ROCm, Vulkan disabled",
+      "runs": 3,
+      "result": "No crash. 31/31 layers on GPU, MoE expert tensors partly in CPU_Mapped buffers (~4.3 GiB on CPU), ROCm0 model buffer 13003 MiB.",
+      "generation_tok_s": [
+        68.57,
+        69.27,
+        68.15
+      ],
+      "gemma4_31b_it_qat": {
+        "offload": "45/61 layers on GPU",
+        "generation_tok_s": 8.18,
+        "crash": false
+      }
+    },
+    "llamacpp_33270": {
+      "issue": "ggml-org/llama.cpp#33270",
+      "backend": "Vulkan, RADV GFX1201, matrix cores KHR_coopmat",
+      "gpt_oss_20b": {
+        "pp512": 4807.44,
+        "tg128_fa_kvq8": 141.56,
+        "tg128_default": 131.56
+      },
+      "gemma4_26b_a4b_q4_0": {
+        "pp512": 4461.38,
+        "tg128_fa_kvq8": 156.8,
+        "tg128_default": 165.27
+      },
+      "note": "Different models from the issue (Inkling-2-Mini). qwen3.6:35b-a3b failed to load in b13269 (metadata error), not a GPU result."
+    }
+  }
+}

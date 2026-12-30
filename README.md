@@ -12,7 +12,7 @@ Measure, document and share repeatable results for local AI on Linux. Public num
 
 ## Results overview (RX 9070 16 GB, gfx1201)
 
-Machine: Ryzen 5 9600X, 48 GB RAM, PikaOS 4 (kernel 7.4.0-pikaos), Mesa 26.3.3 (RADV), ROCm 7.2 bundled with Ollama 0.40.18 (llama.cpp b13269). Text tests: 1 warmup + 3 measured runs, medians. Human-readable reports: [round 2](results/ronda2/SUMMARY.md), [round 3](results/ronda3/SUMMARY.md), [round 4](results/ronda4/SUMMARY.md). Machine-readable: [results/summary.json](results/summary.json).
+Machine: Ryzen 5 9600X, 48 GB RAM, PikaOS 4 (kernel 7.4.0-pikaos), Mesa 26.3.3 (RADV), ROCm 7.2 bundled with Ollama 0.40.18 (llama.cpp b13269). Text tests: 1 warmup + 3 measured runs, medians. Human-readable reports: [round 2](results/ronda2/SUMMARY.md), [round 3](results/ronda3/SUMMARY.md), [round 4](results/ronda4/SUMMARY.md), [round 5](results/ronda5/README.md). Machine-readable: [results/summary.json](results/summary.json).
 
 ### Text generation, tokens/s (short prompt)
 
@@ -42,6 +42,10 @@ Vulkan generated faster than ROCm in every comparison. The Gemma 3 12B is the ab
 | Energy, GPU joules per 1000 generated tokens | 623 (SmolLM2, Vulkan) to 9567 (Gemma 4 31B partly on CPU) |
 
 Upstream issues checked on this GPU: llama.cpp [#26663](https://github.com/ggml-org/llama.cpp/issues/26663), llama.cpp [#33246](https://github.com/ggml-org/llama.cpp/issues/33246) and Ollama [#17895](https://github.com/ollama/ollama/issues/17895). None reproduced on the RX 9070; see [round 3](results/ronda3/SUMMARY.md).
+
+### Round 5: additional AMD issue checks
+
+[Round 5](results/ronda5/README.md) covers ComfyUI cold and warm image generation, MIOpen, Ollama partial offload and llama.cpp mixture-of-experts decoding, with commented reproduction scripts.
 
 ### Additional test: lossless weight compression
 
@@ -112,12 +116,13 @@ linux-ai-bench/
 ├── LICENSE              # GPL-3.0
 ├── DATA_LICENSE.md      # CC BY 4.0 for data and results
 ├── scripts/             # benchmark, suite, checker and workload scripts
+│   └── ronda5/          # scripts to reproduce round 5
 ├── suites/              # suite definitions (rounds 2-4)
 ├── schemas/result.schema.json
 ├── results/
 │   ├── EXAMPLE_placeholder.json
-│   ├── summary.json     # machine-readable overview of rounds 2-4
-│   ├── ronda2/ ronda3/ ronda4/
+│   ├── summary.json     # machine-readable overview of rounds 2-5
+│   ├── ronda2/ ronda3/ ronda4/ ronda5/
 │   └── amafloat-2026-12-29/   # additional standalone test
 └── docs/PRIVACY_AUDIT_PROTOCOL.md
 ```

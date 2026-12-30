@@ -1,0 +1,62 @@
+{
+  "issue": "ollama/ollama#16261",
+  "note": "Durations are in nanoseconds, as returned by Ollama. Generated text was omitted.",
+  "runs": [
+    {
+      "run": "gemma4-26b-ctx2048-run1",
+      "model": "gemma4:26b",
+      "done": true,
+      "done_reason": "length",
+      "total_duration": 6798680433,
+      "load_duration": 5724930842,
+      "prompt_eval_count": 21,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 139272000,
+      "eval_count": 64,
+      "eval_duration": 933360000,
+      "generation_tok_s": 68.57
+    },
+    {
+      "run": "gemma4-26b-ctx2048-run2",
+      "model": "gemma4:26b",
+      "done": true,
+      "done_reason": "length",
+      "total_duration": 4510801092,
+      "load_duration": 3460688995,
+      "prompt_eval_count": 21,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 124235000,
+      "eval_count": 64,
+      "eval_duration": 923875000,
+      "generation_tok_s": 69.27
+    },
+    {
+      "run": "gemma4-26b-ctx2048-run3",
+      "model": "gemma4:26b",
+      "done": true,
+      "done_reason": "length",
+      "total_duration": 4526579879,
+      "load_duration": 3457055796,
+      "prompt_eval_count": 21,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 129407000,
+      "eval_count": 64,
+      "eval_duration": 939037000,
+      "generation_tok_s": 68.15
+    },
+    {
+      "run": "gemma4-31b-ctx2048-run1",
+      "model": "gemma4:31b-it-qat",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 14121349190,
+      "load_duration": 6184991862,
+      "prompt_eval_count": 21,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 603344000,
+      "eval_count": 60,
+      "eval_duration": 7331747000,
+      "generation_tok_s": 8.18
+    }
+  ]
+}

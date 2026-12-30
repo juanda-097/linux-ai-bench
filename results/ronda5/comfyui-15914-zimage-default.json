@@ -1,0 +1,122 @@
+{
+  "issue": "Comfy-Org/ComfyUI#15914",
+  "variant": "default",
+  "gpu_vram_used_before_mib": 70.9,
+  "workflow": "Z-Image Turbo split loaders: z_image_turbo_bf16 + qwen_3_4b (lumina2) + ae; 1024x1024; 8 steps; cfg 1.0; res_multistep/simple; ModelSamplingAuraFlow shift 3; seed 42 fixed; identical prompt every run",
+  "prompt": "A peaceful lake at sunrise, pine forest, mountains in the background, soft light, detailed, landscape photography",
+  "flags": [
+    "--cache-none"
+  ],
+  "runs": [
+    {
+      "seconds": 17.259,
+      "error": null,
+      "iterations_per_second": 1.25,
+      "prompt_executed_s": 17.03,
+      "log_warnings": [],
+      "image": {
+        "mean": 99.7,
+        "std": 72.11,
+        "black_fraction": 0.0066,
+        "sha256_pixels": "3ce87d07739593d7",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 271.2,
+      "vram_peak_mib": 16086.3,
+      "power_w_avg": 98.6,
+      "label": "cold"
+    },
+    {
+      "seconds": 11.45,
+      "error": null,
+      "iterations_per_second": 1.37,
+      "prompt_executed_s": 11.23,
+      "log_warnings": [],
+      "image": {
+        "mean": 99.7,
+        "std": 72.11,
+        "black_fraction": 0.0066,
+        "sha256_pixels": "3ce87d07739593d7",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 797.9,
+      "vram_peak_mib": 13634.2,
+      "power_w_avg": 132.6,
+      "label": "warm_0"
+    },
+    {
+      "seconds": 10.594,
+      "error": null,
+      "iterations_per_second": 1.37,
+      "prompt_executed_s": 10.38,
+      "log_warnings": [],
+      "image": {
+        "mean": 99.7,
+        "std": 72.11,
+        "black_fraction": 0.0066,
+        "sha256_pixels": "3ce87d07739593d7",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 797.0,
+      "vram_peak_mib": 13636.2,
+      "power_w_avg": 144.8,
+      "label": "warm_1"
+    },
+    {
+      "seconds": 10.803,
+      "error": null,
+      "iterations_per_second": 1.37,
+      "prompt_executed_s": 10.58,
+      "log_warnings": [],
+      "image": {
+        "mean": 99.7,
+        "std": 72.11,
+        "black_fraction": 0.0066,
+        "sha256_pixels": "3ce87d07739593d7",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 799.2,
+      "vram_peak_mib": 13636.6,
+      "power_w_avg": 138.7,
+      "label": "warm_2"
+    }
+  ],
+  "env": {
+    "HIP_VISIBLE_DEVICES": "0",
+    "MIOPEN_FIND_MODE": null,
+    "COMFYUI_ENABLE_MIOPEN": null
+  },
+  "comfyui_version": "0.46.3",
+  "pytorch_version": "2.14.1+rocm7.2",
+  "devices": [
+    "cuda:0 AMD Radeon RX 9070 : native"
+  ],
+  "server_log_flags": [
+    "\u001b[32m[INFO]\u001b[0m AMD arch: gfx1201",
+    "\u001b[32m[INFO]\u001b[0m Device: cuda:0 AMD Radeon RX 9070 : native",
+    "\u001b[32m[INFO]\u001b[0m Model storage policy: fast_disk=True paths=['~/ComfyUI/models/vae/ae.safetensors']",
+    "\u001b[32m[INFO]\u001b[0m Set vram state to: NORMAL_VRAM",
+    "\u001b[32m[INFO]\u001b[0m Set: torch.backends.cudnn.enabled = False for better AMD performance.",
+    "\u001b[32m[INFO]\u001b[0m Total VRAM 16304 MB, total RAM 46965 MB",
+    "\u001b[32m[INFO]\u001b[0m Using pytorch attention in VAE",
+    "\u001b[32m[INFO]\u001b[0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16",
+    "\u001b[32m[INFO]\u001b[0m loaded partially; 10022.50 MB usable, 9797.50 MB loaded, 1942.05 MB offloaded, 225.00 MB buffer reserved, lowvram patches: 0",
+    "\u001b[32m[INFO]\u001b[0m pytorch version: 2.14.1+rocm7.2"
+  ]
+}

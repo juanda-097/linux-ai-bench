@@ -1,0 +1,136 @@
+{
+  "issue": "Comfy-Org/ComfyUI#15914",
+  "variant": "fp32vae",
+  "gpu_vram_used_before_mib": 84.5,
+  "workflow": "Z-Image Turbo split loaders: z_image_turbo_bf16 + qwen_3_4b (lumina2) + ae; 1024x1024; 8 steps; cfg 1.0; res_multistep/simple; ModelSamplingAuraFlow shift 3; seed 42 fixed; identical prompt every run",
+  "prompt": "A peaceful lake at sunrise, pine forest, mountains in the background, soft light, detailed, landscape photography",
+  "flags": [
+    "--fp32-vae",
+    "--cache-none"
+  ],
+  "runs": [
+    {
+      "seconds": 39.676,
+      "error": null,
+      "iterations_per_second": 1.24,
+      "prompt_executed_s": 39.45,
+      "log_warnings": [
+        "\u001b[1m\u001b[33m[WARNING]\u001b[0m Warning: Ran out of memory when regular VAE decoding, retrying with tiled VAE decoding."
+      ],
+      "image": {
+        "mean": 99.14,
+        "std": 71.86,
+        "black_fraction": 0.0055,
+        "sha256_pixels": "390f3d2166e10fb9",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 271.2,
+      "vram_peak_mib": 16087.0,
+      "power_w_avg": 192.8,
+      "label": "cold"
+    },
+    {
+      "seconds": 38.348,
+      "error": null,
+      "iterations_per_second": 1.36,
+      "prompt_executed_s": 38.13,
+      "log_warnings": [
+        "\u001b[1m\u001b[33m[WARNING]\u001b[0m Warning: Ran out of memory when regular VAE decoding, retrying with tiled VAE decoding."
+      ],
+      "image": {
+        "mean": 99.14,
+        "std": 71.86,
+        "black_fraction": 0.0055,
+        "sha256_pixels": "390f3d2166e10fb9",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 870.2,
+      "vram_peak_mib": 13704.7,
+      "power_w_avg": 196.4,
+      "label": "warm_0"
+    },
+    {
+      "seconds": 38.439,
+      "error": null,
+      "iterations_per_second": 1.36,
+      "prompt_executed_s": 38.22,
+      "log_warnings": [
+        "\u001b[1m\u001b[33m[WARNING]\u001b[0m Warning: Ran out of memory when regular VAE decoding, retrying with tiled VAE decoding."
+      ],
+      "image": {
+        "mean": 99.14,
+        "std": 71.86,
+        "black_fraction": 0.0055,
+        "sha256_pixels": "390f3d2166e10fb9",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 869.5,
+      "vram_peak_mib": 13706.2,
+      "power_w_avg": 196.3,
+      "label": "warm_1"
+    },
+    {
+      "seconds": 38.566,
+      "error": null,
+      "iterations_per_second": 1.36,
+      "prompt_executed_s": 38.34,
+      "log_warnings": [
+        "\u001b[1m\u001b[33m[WARNING]\u001b[0m Warning: Ran out of memory when regular VAE decoding, retrying with tiled VAE decoding."
+      ],
+      "image": {
+        "mean": 99.14,
+        "std": 71.86,
+        "black_fraction": 0.0055,
+        "sha256_pixels": "390f3d2166e10fb9",
+        "size": [
+          1024,
+          1024,
+          3
+        ]
+      },
+      "vram_baseline_mib": 869.3,
+      "vram_peak_mib": 13706.9,
+      "power_w_avg": 194.4,
+      "label": "warm_2"
+    }
+  ],
+  "env": {
+    "HIP_VISIBLE_DEVICES": "0",
+    "MIOPEN_FIND_MODE": null,
+    "COMFYUI_ENABLE_MIOPEN": null
+  },
+  "comfyui_version": "0.46.3",
+  "pytorch_version": "2.14.1+rocm7.2",
+  "devices": [
+    "cuda:0 AMD Radeon RX 9070 : native"
+  ],
+  "server_log_flags": [
+    "\u001b[1m\u001b[33m[WARNING]\u001b[0m Warning: Ran out of memory when regular VAE decoding, retrying with tiled VAE decoding.",
+    "\u001b[32m[INFO]\u001b[0m AMD arch: gfx1201",
+    "\u001b[32m[INFO]\u001b[0m Device: cuda:0 AMD Radeon RX 9070 : native",
+    "\u001b[32m[INFO]\u001b[0m Model storage policy: fast_disk=True paths=['~/ComfyUI/models/vae/ae.safetensors']",
+    "\u001b[32m[INFO]\u001b[0m Set vram state to: NORMAL_VRAM",
+    "\u001b[32m[INFO]\u001b[0m Set: torch.backends.cudnn.enabled = False for better AMD performance.",
+    "\u001b[32m[INFO]\u001b[0m Setting input directory to: ~/.cache/linux-ai-bench/ronda5-15914-fp32vae/input",
+    "\u001b[32m[INFO]\u001b[0m Setting output directory to: ~/.cache/linux-ai-bench/ronda5-15914-fp32vae/output",
+    "\u001b[32m[INFO]\u001b[0m Setting temp directory to: ~/.cache/linux-ai-bench/ronda5-15914-fp32vae/temp/temp",
+    "\u001b[32m[INFO]\u001b[0m Setting user directory to: ~/.cache/linux-ai-bench/ronda5-15914-fp32vae/user",
+    "\u001b[32m[INFO]\u001b[0m Total VRAM 16304 MB, total RAM 46965 MB",
+    "\u001b[32m[INFO]\u001b[0m Using pytorch attention in VAE",
+    "\u001b[32m[INFO]\u001b[0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float32",
+    "\u001b[32m[INFO]\u001b[0m loaded partially; 10022.50 MB usable, 9797.50 MB loaded, 1942.05 MB offloaded, 225.00 MB buffer reserved, lowvram patches: 0",
+    "\u001b[32m[INFO]\u001b[0m pytorch version: 2.14.1+rocm7.2"
+  ]
+}

@@ -799,6 +799,16 @@
           }
         ]
       }
+    },
+    "ronda5": {
+      "date": "2026-12-29",
+      "human_readable": [
+        "results/ronda5/README.md",
+        "results/ronda5/SUMMARY.md",
+        "results/ronda5/RESUMEN.es.md"
+      ],
+      "file": "results/ronda5/summary.json",
+      "reproduction_scripts": "scripts/ronda5/"
     }
   },
   "additional_tests": {
@@ -842,6 +852,41 @@
         "ronda3/extra/07-olmo3-7b-rocm-ctx32k"
       ],
       "caveat": "Checked by reading summaries of repeated text, not with the codeword repro script of the issue. Different GPU (gfx1201)."
+    },
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI/issues/15914",
+      "topic": "Z-Image cold versus warm output",
+      "reproduced_on_rx9070": false,
+      "evidence": [
+        "ronda5/comfyui-15914-zimage-default",
+        "ronda5/comfyui-15914-zimage-fp32vae"
+      ]
+    },
+    {
+      "url": "https://github.com/Comfy-Org/ComfyUI/issues/17436",
+      "topic": "MIOpen off versus on",
+      "reproduced_on_rx9070": null,
+      "evidence": [
+        "ronda5/comfyui-17436-miopen"
+      ],
+      "caveat": "Performance comparison; MIOpen was faster."
+    },
+    {
+      "url": "https://github.com/ollama/ollama/issues/16261",
+      "topic": "Ollama partial offload on ROCm",
+      "reproduced_on_rx9070": false,
+      "evidence": [
+        "ronda5/ollama-16261/metrics"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/issues/33270",
+      "topic": "Mixture-of-experts decode on Vulkan",
+      "reproduced_on_rx9070": null,
+      "evidence": [
+        "ronda5/summary"
+      ],
+      "caveat": "Comparison data only; different models from the issue."
     }
   ],
   "excluded": "Engine logs, invalid runs and the first preliminary test are not included."

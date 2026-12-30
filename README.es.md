@@ -12,7 +12,7 @@ Medir, documentar y compartir resultados repetibles de IA local en Linux. Los n�
 
 ## Resumen de resultados (RX 9070 16 GB, gfx1201)
 
-Equipo: Ryzen 5 9600X, 48 GB de RAM, PikaOS 4 (kernel 7.4.0-pikaos), Mesa 26.3.3 (RADV), ROCm 7.2 incluido en Ollama 0.40.18 (llama.cpp b13269). Pruebas de texto: 1 calentamiento + 3 medidas, medianas. Informes para leer: [ronda 2](results/ronda2/RESUMEN.es.md), [ronda 3](results/ronda3/RESUMEN.es.md), [ronda 4](results/ronda4/RESUMEN.es.md). Para máquinas: [results/summary.json](results/summary.json).
+Equipo: Ryzen 5 9600X, 48 GB de RAM, PikaOS 4 (kernel 7.4.0-pikaos), Mesa 26.3.3 (RADV), ROCm 7.2 incluido en Ollama 0.40.18 (llama.cpp b13269). Pruebas de texto: 1 calentamiento + 3 medidas, medianas. Informes para leer: [ronda 2](results/ronda2/RESUMEN.es.md), [ronda 3](results/ronda3/RESUMEN.es.md), [ronda 4](results/ronda4/RESUMEN.es.md), [ronda 5](results/ronda5/README.md#español). Para máquinas: [results/summary.json](results/summary.json).
 
 ### Generación de texto, tokens/s (prompt corto)
 

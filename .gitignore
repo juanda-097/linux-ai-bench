@@ -11,9 +11,13 @@ results/*
 !results/ronda2/
 !results/ronda3/
 !results/ronda4/
+!results/ronda5/
 !results/amafloat-2026-12-29/
 *.log
 results/**/invalid/
+# Round 5: local engine logs and raw responses containing generated text.
+results/ronda5/ollama-16261/log-*.txt
+results/ronda5/ollama-16261/resp-*.json
 
 # Privacy audit captures (never commit raw traffic)
 *.pcap
